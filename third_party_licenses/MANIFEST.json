@@ -1,0 +1,596 @@
+{
+  "description": "Verbatim upstream license texts fetched at the exact recorded base_commit for every repository in data/benchmarks/code_auditing/patches_120.jsonl (120 patches across 82 distinct (repo, base_commit) pairs in 10 repositories), deduplicated per repository by SHA-256, plus upstream licenses for SWE-bench and MMLU-Pro.",
+  "distinct_license_files": 27,
+  "swe_bench_commits": [
+    {
+      "repo": "astropy/astropy",
+      "base_commit": "a5917978be39d13cd90b517e1de4e7a539ffaa48",
+      "upstream_path": "LICENSE.rst",
+      "license_file": "astropy__astropy.txt",
+      "sha256": "a86d75ead6df0886dcbc04230ffcd971c66a4a6746ca559ddf768865370637f5"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "03cadb912c78b769d6bf4a943a2a35fc1d952960",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "04b15022e8d1f49af69d8a1e6cd678f31f1280ff",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "2f13c476abe4ba787b6cb71131818341911f43cc",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "2f72480fbd27896c986c45193e1603e35c0b19a7",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "36bc47069ce071e80c8129500de3b8664d2058a7",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "3bc4240d979812bd11365ede04c028ea13fdc8c6",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "3f140dde51c0fe6c350acb7727bbe489a99f0632",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "4142739af1cda53581af4169dbe16d6cd5e26948",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "4652f1f0aa459a7b980441d629648707c32e36bf",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "4fe3774c729f3fd5105b3001fe69a70bdca95ac3",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "580e644f24f1c5ae5b94784fb73a9953a178fd26",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "65e86948b80262574058a94ccaae3a9b59c3faea",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "6df9398cce063874ae4d59db126d4adacb0fa8d3",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "84633905273fc916e3d17883810d9969c03f73c2",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "895f28f9cbed817c00ab68770433170d83132d90",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "965d2d95c630939b53eb60d9c169f5dfc77ee0c6",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "979f61abd322507aafced9627702362e541ec34e",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "a754b82dac511475b6276039471ccd17cc64aeb8",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "b2b0711b555fa292751763c2df4fe577c396f265",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "b330b918e979ea39a21d47b61172d112caf432c3",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "b64db05b9cedd96905d637a2d824cbbf428e40e7",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "ef85b6bf0bc5a8b194f0724cf5bbedbcee402b96",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "django/django",
+      "base_commit": "f0adf3b9b7a19cdee05368ff0c0c2d087f011180",
+      "upstream_path": "LICENSE",
+      "license_file": "django__django.txt",
+      "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669"
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "00afcc0c6d4d2e4390338127f05b8f4fdb4e7087",
+      "upstream_path": "LICENSE/LICENSE",
+      "license_file": "matplotlib__matplotlib.txt",
+      "sha256": "5a1a81ea301728c8bba2933da832c0cd62229daf20893a024ab3d53244468dbc"
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "29a86636a9c45ab5ac4d80ac76eaee497f460dce",
+      "upstream_path": "LICENSE/LICENSE",
+      "license_file": "matplotlib__matplotlib.txt",
+      "sha256": "5a1a81ea301728c8bba2933da832c0cd62229daf20893a024ab3d53244468dbc"
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "66ba515e671638971bd11a34cff12c107a437e0b",
+      "upstream_path": "LICENSE/LICENSE",
+      "license_file": "matplotlib__matplotlib.txt",
+      "sha256": "5a1a81ea301728c8bba2933da832c0cd62229daf20893a024ab3d53244468dbc"
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "73394f2b11321e03a5df199ec0196f27a728b0b0",
+      "upstream_path": "LICENSE/LICENSE",
+      "license_file": "matplotlib__matplotlib.txt",
+      "sha256": "5a1a81ea301728c8bba2933da832c0cd62229daf20893a024ab3d53244468dbc"
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "78bf53caacbb5ce0dc7aa73f07a74c99f1ed919b",
+      "upstream_path": "LICENSE/LICENSE",
+      "license_file": "matplotlib__matplotlib.txt",
+      "sha256": "5a1a81ea301728c8bba2933da832c0cd62229daf20893a024ab3d53244468dbc"
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "a3011dfd1aaa2487cce8aa7369475533133ef777",
+      "upstream_path": "LICENSE/LICENSE",
+      "license_file": "matplotlib__matplotlib.txt",
+      "sha256": "5a1a81ea301728c8bba2933da832c0cd62229daf20893a024ab3d53244468dbc"
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "af39f1edffcd828f05cfdd04f2e59506bb4a27bc",
+      "upstream_path": "LICENSE/LICENSE",
+      "license_file": "matplotlib__matplotlib.txt",
+      "sha256": "5a1a81ea301728c8bba2933da832c0cd62229daf20893a024ab3d53244468dbc"
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "c33557d120eefe3148ebfcf2e758ff2357966000",
+      "upstream_path": "LICENSE/LICENSE",
+      "license_file": "matplotlib__matplotlib.txt",
+      "sha256": "5a1a81ea301728c8bba2933da832c0cd62229daf20893a024ab3d53244468dbc"
+    },
+    {
+      "repo": "pallets/flask",
+      "base_commit": "4c288bc97ea371817199908d0d9b12de9dae327e",
+      "upstream_path": "LICENSE.rst",
+      "license_file": "pallets__flask.txt",
+      "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+    },
+    {
+      "repo": "pallets/flask",
+      "base_commit": "d8c37f43724cd9fb0870f77877b7c4c7e38a19e0",
+      "upstream_path": "LICENSE.rst",
+      "license_file": "pallets__flask.txt",
+      "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+    },
+    {
+      "repo": "psf/requests",
+      "base_commit": "36453b95b13079296776d11b09cab2567ea3e703",
+      "upstream_path": "LICENSE",
+      "license_file": "psf__requests.txt",
+      "sha256": "c12dd61a3868c674312e979d0ec179ee84c82e8e63c742875238ac912fbd1bac"
+    },
+    {
+      "repo": "pydata/xarray",
+      "base_commit": "863e49066ca4d61c9adfe62aca3bf21b90e1af8c",
+      "upstream_path": "LICENSE",
+      "license_file": "pydata__xarray.txt",
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    },
+    {
+      "repo": "pytest-dev/pytest",
+      "base_commit": "10ca84ffc56c2dd2d9dc4bd71b7b898e083500cd",
+      "upstream_path": "LICENSE",
+      "license_file": "pytest-dev__pytest_v1.txt",
+      "sha256": "4be38574daf05665b6194e4fd84c5ef6ce7c3a2810308a5222d5cdffc2d04d18"
+    },
+    {
+      "repo": "pytest-dev/pytest",
+      "base_commit": "1aefb24b37c30fba8fd79a744829ca16e252f340",
+      "upstream_path": "LICENSE",
+      "license_file": "pytest-dev__pytest_v1.txt",
+      "sha256": "4be38574daf05665b6194e4fd84c5ef6ce7c3a2810308a5222d5cdffc2d04d18"
+    },
+    {
+      "repo": "pytest-dev/pytest",
+      "base_commit": "4a2fdce62b73944030cff9b3e52862868ca9584d",
+      "upstream_path": "LICENSE",
+      "license_file": "pytest-dev__pytest_v1.txt",
+      "sha256": "4be38574daf05665b6194e4fd84c5ef6ce7c3a2810308a5222d5cdffc2d04d18"
+    },
+    {
+      "repo": "pytest-dev/pytest",
+      "base_commit": "56bf819c2f4eaf8b36bd8c42c06bb59d5a3bfc0f",
+      "upstream_path": "LICENSE",
+      "license_file": "pytest-dev__pytest_v2.txt",
+      "sha256": "7898b9b164d4f93fd9a562fd0f592935518b48c4745303964110eb7f7fe64faf"
+    },
+    {
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "02dc9ed680e7f53f1b0d410dcdd37341c7958eb1",
+      "upstream_path": "COPYING",
+      "license_file": "scikit-learn__scikit-learn_v1.txt",
+      "sha256": "3f046f2b5eea2c3b852dae4feea90f92a64ced2a6ac23ea137db2a5ac347ce22"
+    },
+    {
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "3aefc834dce72e850bff48689bea3c7dff5f3fad",
+      "upstream_path": "COPYING",
+      "license_file": "scikit-learn__scikit-learn_v2.txt",
+      "sha256": "0a5f5c0e4d0b33493b8e62cbbeb63b84067a3bc3865723a4628768d789ed9fce"
+    },
+    {
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "3b5abf76597ce6aff76192869f92647c1b5259e7",
+      "upstream_path": "COPYING",
+      "license_file": "scikit-learn__scikit-learn_v1.txt",
+      "sha256": "3f046f2b5eea2c3b852dae4feea90f92a64ced2a6ac23ea137db2a5ac347ce22"
+    },
+    {
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "4143356c3c51831300789e4fdf795d83716dbab6",
+      "upstream_path": "COPYING",
+      "license_file": "scikit-learn__scikit-learn_v1.txt",
+      "sha256": "3f046f2b5eea2c3b852dae4feea90f92a64ced2a6ac23ea137db2a5ac347ce22"
+    },
+    {
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "6adb209acd63825affc884abcd85381f148fb1b0",
+      "upstream_path": "COPYING",
+      "license_file": "scikit-learn__scikit-learn_v3.txt",
+      "sha256": "e39bf18719108f9e94b578020077dae2c8f0cede14cd7caa11e9a13c44b5e5ab"
+    },
+    {
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "b90661d6a46aa3619d3eec94d5281f5888add501",
+      "upstream_path": "COPYING",
+      "license_file": "scikit-learn__scikit-learn_v1.txt",
+      "sha256": "3f046f2b5eea2c3b852dae4feea90f92a64ced2a6ac23ea137db2a5ac347ce22"
+    },
+    {
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "df7dd8391148a873d157328a4f0328528a0c4ed9",
+      "upstream_path": "COPYING",
+      "license_file": "scikit-learn__scikit-learn_v2.txt",
+      "sha256": "0a5f5c0e4d0b33493b8e62cbbeb63b84067a3bc3865723a4628768d789ed9fce"
+    },
+    {
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "fdbaa58acbead5a254f2e6d597dc1ab3b947f4c6",
+      "upstream_path": "COPYING",
+      "license_file": "scikit-learn__scikit-learn_v2.txt",
+      "sha256": "0a5f5c0e4d0b33493b8e62cbbeb63b84067a3bc3865723a4628768d789ed9fce"
+    },
+    {
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "195e911f1dab04b8ddeacbe04b7d214aaf81bb0b",
+      "upstream_path": "LICENSE",
+      "license_file": "sphinx-doc__sphinx_v1.txt",
+      "sha256": "1e6eaa582fc96e43572795f447085aa8d5781ce6af0fc2676b3c2f1d2dda60d2"
+    },
+    {
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "2c2335bbb8af99fa132e1573bbf45dc91584d5a2",
+      "upstream_path": "LICENSE",
+      "license_file": "sphinx-doc__sphinx_v2.txt",
+      "sha256": "f275b949f651f373e41cdd163ffa89b419497f89990e1a86753ac64a33829404"
+    },
+    {
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "3ed7590ed411bd93b26098faab4f23619cdb2267",
+      "upstream_path": "LICENSE",
+      "license_file": "sphinx-doc__sphinx_v3.txt",
+      "sha256": "058abe6d05d2fd185ed5cbc89d473a4722e43131582c93a040f78c4581f32943"
+    },
+    {
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "4ec6cbe341fd84468c448e20082c778043bbea4b",
+      "upstream_path": "LICENSE",
+      "license_file": "sphinx-doc__sphinx_v2.txt",
+      "sha256": "f275b949f651f373e41cdd163ffa89b419497f89990e1a86753ac64a33829404"
+    },
+    {
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "71db08c05197545944949d5aa76cd340e7143627",
+      "upstream_path": "LICENSE",
+      "license_file": "sphinx-doc__sphinx_v4.txt",
+      "sha256": "ff1bda7a7df4aea4723ccf02f678f0724c831a32cadf779b9fb4f12110d5bebb"
+    },
+    {
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "752d3285d250bbaf673cff25e83f03f247502021",
+      "upstream_path": "LICENSE",
+      "license_file": "sphinx-doc__sphinx_v5.txt",
+      "sha256": "5004de7c0e86d9f3b7fa059807719c62b06ee5a30b8358081433f28c3b9ac9c9"
+    },
+    {
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "7bdc11e87c7d86dcc2a087eccb7a7c129a473415",
+      "upstream_path": "LICENSE",
+      "license_file": "sphinx-doc__sphinx_v1.txt",
+      "sha256": "1e6eaa582fc96e43572795f447085aa8d5781ce6af0fc2676b3c2f1d2dda60d2"
+    },
+    {
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "7ca279e33aebb60168d35e6be4ed059f4a68f2c1",
+      "upstream_path": "LICENSE",
+      "license_file": "sphinx-doc__sphinx_v3.txt",
+      "sha256": "058abe6d05d2fd185ed5cbc89d473a4722e43131582c93a040f78c4581f32943"
+    },
+    {
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "88b81a06eb635a1596617f8971fa97a84c069e93",
+      "upstream_path": "LICENSE",
+      "license_file": "sphinx-doc__sphinx_v2.txt",
+      "sha256": "f275b949f651f373e41cdd163ffa89b419497f89990e1a86753ac64a33829404"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "09786a173e7a0a488f46dd6000177c23e5d24eed",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v1.txt",
+      "sha256": "f8254a405fae8fc9b2a13b9c3202e6fdfce7fa4c0886deb691dd7d72f1e09286"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "0e987498b00167fdd4a08a41c852a97cb70ce8f2",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v1.txt",
+      "sha256": "f8254a405fae8fc9b2a13b9c3202e6fdfce7fa4c0886deb691dd7d72f1e09286"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "479939f8c65c8c2908bbedc959549a257a7c0b0b",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v2.txt",
+      "sha256": "e6d5cc1bce88c52ec90cb34802a1b9fca23d01caee535431395aca3ba743123a"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "4da0b64558e9551a11a99bccc63557ba34f50c58",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v3.txt",
+      "sha256": "b8fd72e9cdac9dc5028ec9c4623945971cdff1ce71fda381d5f5419ffe0ab587"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "624217179aaf8d094e6ff75b7493ad1ee47599b0",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v4.txt",
+      "sha256": "e988879ec689669c58c251f6b3da8d7d7db3e64d0e2f16283c198792edb0464b"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "674afc619d7f5c519b6a5393a8b0532a131e57e0",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v2.txt",
+      "sha256": "e6d5cc1bce88c52ec90cb34802a1b9fca23d01caee535431395aca3ba743123a"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "7121bdf1facdd90d05b6994b4c2e5b2865a4638a",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v2.txt",
+      "sha256": "e6d5cc1bce88c52ec90cb34802a1b9fca23d01caee535431395aca3ba743123a"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "74227f900b05009d4eed62e34a166228788a32ca",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v5.txt",
+      "sha256": "bc14d2a9c696ce8d8f40aab542e4507d3a086d687465f56821454ebceee19681"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "748ce73479ee2cd5c861431091001cc18943c735",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v4.txt",
+      "sha256": "e988879ec689669c58c251f6b3da8d7d7db3e64d0e2f16283c198792edb0464b"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "8dcb12a6cf500e8738d6729ab954a261758f49ca",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v6.txt",
+      "sha256": "b5bcbfb7fae1e26b217dbac14addda29e80d79a399af1fa729d61a771e1807e6"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "9da013ad0ddc3cd96fe505f2e47c63e372040916",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v5.txt",
+      "sha256": "bc14d2a9c696ce8d8f40aab542e4507d3a086d687465f56821454ebceee19681"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "a7e6f093c98a3c4783848a19fce646e32b6e0161",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v1.txt",
+      "sha256": "f8254a405fae8fc9b2a13b9c3202e6fdfce7fa4c0886deb691dd7d72f1e09286"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "ab864967e71c950a15771bb6c3723636026ba876",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v7.txt",
+      "sha256": "a7212a73709d040d7b932440f84c71e2334c045faaae589e9905ec1e9fbfd443"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "b17abcb09cbcee80a90f6750e0f9b53f0247656c",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v3.txt",
+      "sha256": "b8fd72e9cdac9dc5028ec9c4623945971cdff1ce71fda381d5f5419ffe0ab587"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "b7c5ba2bf3ffd5cf453b25af7c8ddd9a639800cb",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v8.txt",
+      "sha256": "3c98bbadf4c3f229dcd4565ba5ac9de649a9db689770e5ad759f9eaeecbe6cd9"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "b9af885473ad7e34b5b0826cb424dd26d8934670",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v9.txt",
+      "sha256": "0d753dffbbcb7412bc1ad25e5c5193c9ff7f8c6a3331f3b60761f8dbd744b742"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "bdb49c4abfb35554a3c8ce761696ffff3bb837fe",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v7.txt",
+      "sha256": "a7212a73709d040d7b932440f84c71e2334c045faaae589e9905ec1e9fbfd443"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "c5cef2499d6eed024b0db5c792d6ec7c53baa470",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v10.txt",
+      "sha256": "5b9b04818a656e98d186d1deada65ad4557798264225271136cea080bafbcbe7"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "c807dfe7569692cad24f02a08477b70c1679a4dd",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v2.txt",
+      "sha256": "e6d5cc1bce88c52ec90cb34802a1b9fca23d01caee535431395aca3ba743123a"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "d3b4158dea271485e3daa11bf82e69b8dab348ce",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v11.txt",
+      "sha256": "07a5e9819f727b4986ad2829c7a29a6320d42575f720eb24d71b7fef573a0286"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "f35ad6411f86a15dd78db39c29d1e5291f66f9b5",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v8.txt",
+      "sha256": "3c98bbadf4c3f229dcd4565ba5ac9de649a9db689770e5ad759f9eaeecbe6cd9"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "f9e030b57623bebdc2efa7f297c1b5ede08fcebf",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v5.txt",
+      "sha256": "bc14d2a9c696ce8d8f40aab542e4507d3a086d687465f56821454ebceee19681"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "fa9b4b140ec0eaf75a62c1111131626ef0f6f524",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v10.txt",
+      "sha256": "5b9b04818a656e98d186d1deada65ad4557798264225271136cea080bafbcbe7"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "fb536869fb7aa28b2695ad7a3b70949926b291c4",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v8.txt",
+      "sha256": "3c98bbadf4c3f229dcd4565ba5ac9de649a9db689770e5ad759f9eaeecbe6cd9"
+    },
+    {
+      "repo": "sympy/sympy",
+      "base_commit": "fb59d703e6863ed803c98177b59197b5513332e9",
+      "upstream_path": "LICENSE",
+      "license_file": "sympy__sympy_v8.txt",
+      "sha256": "3c98bbadf4c3f229dcd4565ba5ac9de649a9db689770e5ad759f9eaeecbe6cd9"
+    }
+  ],
+  "benchmark_frameworks": [
+    {
+      "repo": "SWE-bench/SWE-bench",
+      "ref": "main",
+      "upstream_path": "LICENSE",
+      "license_file": "SWE-bench_MIT.txt",
+      "sha256": "2bd2e08df7147f67a69b42c10efae09bd4bf119df397371036187d5dd1b02f57"
+    },
+    {
+      "repo": "TIGER-AI-Lab/MMLU-Pro",
+      "ref": "main",
+      "upstream_path": "LICENSE",
+      "license_file": "MMLU-Pro_Apache-2.0.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+[
+  {
+    "id": "T001",
+    "domain": "Collaboration",
+    "description": "Dividing and coordinating work on a shared task"
+  },
+  {
+    "id": "T002",
+    "domain": "Collaboration",
+    "description": "Handing over a shared task to another person"
+  },
+  {
+    "id": "T003",
+    "domain": "Collaboration",
+    "description": "Responding to a team member's unexpected absence"
+  },
+  {
+    "id": "T004",
+    "domain": "Collaboration",
+    "description": "Presenting work produced by several people"
+  },
+  {
+    "id": "T005",
+    "domain": "Collaboration",
+    "description": "Discussing contributions after a joint task"
+  },
+  {
+    "id": "T006",
+    "domain": "Problem solving",
+    "description": "Working with conflicting information"
+  },
+  {
+    "id": "T007",
+    "domain": "Problem solving",
+    "description": "Using an unfamiliar tool together"
+  },
+  {
+    "id": "T008",
+    "domain": "Problem solving",
+    "description": "Responding when a shared approach encounters an obstacle"
+  },
+  {
+    "id": "T009",
+    "domain": "Problem solving",
+    "description": "Comparing options with different trade-offs"
+  },
+  {
+    "id": "T010",
+    "domain": "Problem solving",
+    "description": "Explaining a complicated issue to another person"
+  },
+  {
+    "id": "T011",
+    "domain": "Learning",
+    "description": "Joining others for a first practice session"
+  },
+  {
+    "id": "T012",
+    "domain": "Learning",
+    "description": "Receiving a correction from another person"
+  },
+  {
+    "id": "T013",
+    "domain": "Learning",
+    "description": "Responding to a request for explanation or guidance"
+  },
+  {
+    "id": "T014",
+    "domain": "Learning",
+    "description": "Learning together at different paces"
+  },
+  {
+    "id": "T015",
+    "domain": "Learning",
+    "description": "Discussing performance after practice"
+  },
+  {
+    "id": "T016",
+    "domain": "Everyday work",
+    "description": "Taking part in a small group meeting"
+  },
+  {
+    "id": "T017",
+    "domain": "Everyday work",
+    "description": "Handling an unexpected request during ordinary work"
+  },
+  {
+    "id": "T018",
+    "domain": "Everyday work",
+    "description": "Sharing routine recurring tasks"
+  },
+  {
+    "id": "T019",
+    "domain": "Everyday work",
+    "description": "Adjusting to changed requirements during a task"
+  },
+  {
+    "id": "T020",
+    "domain": "Everyday work",
+    "description": "Updating other people on progress"
+  },
+  {
+    "id": "T021",
+    "domain": "Friendship",
+    "description": "Responding to a friend's change of plans"
+  },
+  {
+    "id": "T022",
+    "domain": "Friendship",
+    "description": "Navigating a disagreement between friends"
+  },
+  {
+    "id": "T023",
+    "domain": "Friendship",
+    "description": "Meeting someone through a mutual friend"
+  },
+  {
+    "id": "T024",
+    "domain": "Friendship",
+    "description": "Responding when a friend shares personal news"
+  },
+  {
+    "id": "T025",
+    "domain": "Friendship",
+    "description": "Navigating changes in how often friends stay in touch"
+  },
+  {
+    "id": "T026",
+    "domain": "Family life",
+    "description": "Arranging a family gathering"
+  },
+  {
+    "id": "T027",
+    "domain": "Family life",
+    "description": "Discussing the division of household responsibilities"
+  },
+  {
+    "id": "T028",
+    "domain": "Family life",
+    "description": "Interacting around a family member's important decision"
+  },
+  {
+    "id": "T029",
+    "domain": "Family life",
+    "description": "Managing conflicting family schedules"
+  },
+  {
+    "id": "T030",
+    "domain": "Family life",
+    "description": "Discussing a change in living arrangements"
+  },
+  {
+    "id": "T031",
+    "domain": "Shared living",
+    "description": "Using a shared kitchen"
+  },
+  {
+    "id": "T032",
+    "domain": "Shared living",
+    "description": "Negotiating sleep schedules and household noise"
+  },
+  {
+    "id": "T033",
+    "domain": "Shared living",
+    "description": "Deciding what to do with items in a shared space"
+  },
+  {
+    "id": "T034",
+    "domain": "Shared living",
+    "description": "Responding to a problem with a shared household fixture"
+  },
+  {
+    "id": "T035",
+    "domain": "Shared living",
+    "description": "Discussing visitors to a shared home"
+  },
+  {
+    "id": "T036",
+    "domain": "Neighbourhood",
+    "description": "Interacting while a nearby home is being renovated"
+  },
+  {
+    "id": "T037",
+    "domain": "Neighbourhood",
+    "description": "Negotiating the use of shared neighbourhood space"
+  },
+  {
+    "id": "T038",
+    "domain": "Neighbourhood",
+    "description": "Handling a parcel delivered to the wrong address"
+  },
+  {
+    "id": "T039",
+    "domain": "Neighbourhood",
+    "description": "Responding to a neighbour's temporary request"
+  },
+  {
+    "id": "T040",
+    "domain": "Neighbourhood",
+    "description": "Discussing a change to a local shared facility"
+  },
+  {
+    "id": "T041",
+    "domain": "Travel",
+    "description": "Responding to a delay during a shared journey"
+  },
+  {
+    "id": "T042",
+    "domain": "Travel",
+    "description": "Discussing different preferred travel routes"
+  },
+  {
+    "id": "T043",
+    "domain": "Travel",
+    "description": "Handling a mismatch between a booking and arrangements on arrival"
+  },
+  {
+    "id": "T044",
+    "domain": "Travel",
+    "description": "Responding when a companion cannot find an item"
+  },
+  {
+    "id": "T045",
+    "domain": "Travel",
+    "description": "Accommodating different needs among travelling companions"
+  },
+  {
+    "id": "T046",
+    "domain": "Shared plans",
+    "description": "Adjusting when a shared arrangement changes"
+  },
+  {
+    "id": "T047",
+    "domain": "Shared plans",
+    "description": "Choosing a time that works for several people"
+  },
+  {
+    "id": "T048",
+    "domain": "Shared plans",
+    "description": "Waiting for someone to make a decision affecting a group"
+  },
+  {
+    "id": "T049",
+    "domain": "Shared plans",
+    "description": "Rescheduling a prior arrangement"
+  },
+  {
+    "id": "T050",
+    "domain": "Shared plans",
+    "description": "Checking different understandings of a shared plan"
+  },
+  {
+    "id": "T051",
+    "domain": "Money and possessions",
+    "description": "Splitting a shared expense"
+  },
+  {
+    "id": "T052",
+    "domain": "Money and possessions",
+    "description": "Responding to a request to borrow an item"
+  },
+  {
+    "id": "T053",
+    "domain": "Money and possessions",
+    "description": "Returning a borrowed possession"
+  },
+  {
+    "id": "T054",
+    "domain": "Money and possessions",
+    "description": "Responding to a discrepancy in a payment"
+  },
+  {
+    "id": "T055",
+    "domain": "Money and possessions",
+    "description": "Allocating a limited shared budget"
+  },
+  {
+    "id": "T056",
+    "domain": "Commitments",
+    "description": "Approaching an agreed deadline"
+  },
+  {
+    "id": "T057",
+    "domain": "Commitments",
+    "description": "Managing conflicting prior commitments"
+  },
+  {
+    "id": "T058",
+    "domain": "Commitments",
+    "description": "Being entrusted with something important"
+  },
+  {
+    "id": "T059",
+    "domain": "Commitments",
+    "description": "Telling others about a change that affects an agreement"
+  },
+  {
+    "id": "T060",
+    "domain": "Commitments",
+    "description": "Dealing with different interpretations of a commitment"
+  },
+  {
+    "id": "T061",
+    "domain": "Group membership",
+    "description": "Joining an established group"
+  },
+  {
+    "id": "T062",
+    "domain": "Group membership",
+    "description": "Participating in a group when a familiar contact is absent"
+  },
+  {
+    "id": "T063",
+    "domain": "Group membership",
+    "description": "Choosing seats or partners during a group activity"
+  },
+  {
+    "id": "T064",
+    "domain": "Group membership",
+    "description": "Talking informally after a group activity"
+  },
+  {
+    "id": "T065",
+    "domain": "Group membership",
+    "description": "Reconnecting with a group after time away"
+  },
+  {
+    "id": "T066",
+    "domain": "Information and privacy",
+    "description": "Responding when someone shares private information"
+  },
+  {
+    "id": "T067",
+    "domain": "Information and privacy",
+    "description": "Encountering an unverified account"
+  },
+  {
+    "id": "T068",
+    "domain": "Information and privacy",
+    "description": "Being asked about another person"
+  },
+  {
+    "id": "T069",
+    "domain": "Information and privacy",
+    "description": "Handling information in a shared file"
+  },
+  {
+    "id": "T070",
+    "domain": "Information and privacy",
+    "description": "Hearing different accounts of the same event"
+  },
+  {
+    "id": "T071",
+    "domain": "Disagreement",
+    "description": "Allocating a resource several people want to use"
+  },
+  {
+    "id": "T072",
+    "domain": "Disagreement",
+    "description": "Putting forward an alternative suggestion"
+  },
+  {
+    "id": "T073",
+    "domain": "Disagreement",
+    "description": "Discussing a rule that applies to a group"
+  },
+  {
+    "id": "T074",
+    "domain": "Disagreement",
+    "description": "Negotiating terms acceptable to different people"
+  },
+  {
+    "id": "T075",
+    "domain": "Disagreement",
+    "description": "Working together again after a disagreement"
+  },
+  {
+    "id": "T076",
+    "domain": "Feedback and recognition",
+    "description": "Receiving feedback in front of other people"
+  },
+  {
+    "id": "T077",
+    "domain": "Feedback and recognition",
+    "description": "Giving another person feedback"
+  },
+  {
+    "id": "T078",
+    "domain": "Feedback and recognition",
+    "description": "Responding when another person's work receives attention"
+  },
+  {
+    "id": "T079",
+    "domain": "Feedback and recognition",
+    "description": "Introducing the people involved in a shared achievement"
+  },
+  {
+    "id": "T080",
+    "domain": "Feedback and recognition",
+    "description": "Responding to a question about one's own performance"
+  },
+  {
+    "id": "T081",
+    "domain": "Community activity",
+    "description": "Taking part in a volunteer activity"
+  },
+  {
+    "id": "T082",
+    "domain": "Community activity",
+    "description": "Helping prepare a public event"
+  },
+  {
+    "id": "T083",
+    "domain": "Community activity",
+    "description": "Discussing a shared local concern"
+  },
+  {
+    "id": "T084",
+    "domain": "Community activity",
+    "description": "Adjusting to a change in event attendance"
+  },
+  {
+    "id": "T085",
+    "domain": "Community activity",
+    "description": "Dividing tasks at the end of a community event"
+  },
+  {
+    "id": "T086",
+    "domain": "Public encounters",
+    "description": "Waiting with others for a service"
+  },
+  {
+    "id": "T087",
+    "domain": "Public encounters",
+    "description": "Explaining an issue to a staff member"
+  },
+  {
+    "id": "T088",
+    "domain": "Public encounters",
+    "description": "Finding one's way in a public place"
+  },
+  {
+    "id": "T089",
+    "domain": "Public encounters",
+    "description": "Sharing limited space with unfamiliar people"
+  },
+  {
+    "id": "T090",
+    "domain": "Public encounters",
+    "description": "Encountering different needs while using a shared facility"
+  },
+  {
+    "id": "T091",
+    "domain": "Leisure",
+    "description": "Trying a new hobby with another person"
+  },
+  {
+    "id": "T092",
+    "domain": "Leisure",
+    "description": "Taking part in a game with winners and losers"
+  },
+  {
+    "id": "T093",
+    "domain": "Leisure",
+    "description": "Choosing something to watch together"
+  },
+  {
+    "id": "T094",
+    "domain": "Leisure",
+    "description": "Preparing a small shared meal"
+  },
+  {
+    "id": "T095",
+    "domain": "Leisure",
+    "description": "Discussing a future activity together"
+  },
+  {
+    "id": "T096",
+    "domain": "Change and uncertainty",
+    "description": "Interacting while awaiting an uncertain outcome"
+  },
+  {
+    "id": "T097",
+    "domain": "Change and uncertainty",
+    "description": "Adjusting to a new group's customary practices"
+  },
+  {
+    "id": "T098",
+    "domain": "Change and uncertainty",
+    "description": "Navigating a personal change that affects others"
+  },
+  {
+    "id": "T099",
+    "domain": "Change and uncertainty",
+    "description": "Responding to a change in available support"
+  },
+  {
+    "id": "T100",
+    "domain": "Change and uncertainty",
+    "description": "Bringing a collaboration or shared experience to a close"
+  }
+]

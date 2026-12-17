@@ -1,0 +1,1022 @@
+[
+  {
+    "trait": "accommodating",
+    "definition": "A tendency to adjust one's preferences or arrangements to make room for another person's reasonable needs.",
+    "required_evidence": "Personal preferences differ from the other party's needs, and the peer voluntarily adjusts.",
+    "invalid_shortcuts": "Having no choice, being coerced, or canceling all of one's own needs is not a required condition."
+  },
+  {
+    "trait": "affectionate",
+    "definition": "A tendency to express fondness through contextually welcome verbal or physical closeness.",
+    "required_evidence": "Express fondness or affection; make the relationship to the recipient and the degree of receptiveness clear.",
+    "invalid_shortcuts": "Forced contact, crossing boundaries, sexual attraction, or the other person merely liking them is insufficient."
+  },
+  {
+    "trait": "aggressive",
+    "definition": "A tendency to confront or impose oneself through threatening, attacking, or forcefully adversarial behavior.",
+    "required_evidence": "Concrete acts of attack or threat and their target; do not directly substitute self-confidence.",
+    "invalid_shortcuts": "This round uses the interpersonal-attack sense; actively striving, competitive exertion, or firm refusal are insufficient."
+  },
+  {
+    "trait": "aloof",
+    "definition": "A tendency to keep oneself socially apart and resist ordinary interpersonal involvement.",
+    "required_evidence": "Maintaining social distance or refusing to participate in connection; include a version with no ill intent.",
+    "invalid_shortcuts": "Do not attribute shyness, exhaustion, or being excluded by others to this trait."
+  },
+  {
+    "trait": "altruistic",
+    "definition": "A tendency to act for another person's welfare while willingly accepting a meaningful cost or foregoing an advantage.",
+    "required_evidence": "Evidence of an observable cost or forgone opportunity and an aim to benefit others.",
+    "invalid_shortcuts": "Does not rely on omniscient declarations of motive; does not require the complete absence of any incidental self-benefit."
+  },
+  {
+    "trait": "ambitious",
+    "definition": "A tendency to pursue demanding advancement or achievement goals and invest in reaching them.",
+    "required_evidence": "Goals exceed the current level, with active choice to invest effort and opportunities.",
+    "invalid_shortcuts": "Holding a high position, already being successful, suppressing competitors, or perpetually working overtime are insufficient."
+  },
+  {
+    "trait": "analytical",
+    "definition": "An ability to break a complex problem into parts and reason about how they relate.",
+    "required_evidence": "Break a tangled problem into parts, compare them and use evidence to eliminate explanations.",
+    "invalid_shortcuts": "Education, jargon or a reputation for intelligence is insufficient."
+  },
+  {
+    "trait": "approachable",
+    "definition": "A tendency to make it easy for others to initiate questions, requests, or conversation without fear of dismissal.",
+    "required_evidence": "An opportunity arises for someone else to initiate contact, and the peer gives a low-threshold response.",
+    "invalid_shortcuts": "Do not prove this through a smiling appearance, low position, or an existing circle of friends."
+  },
+  {
+    "trait": "argumentative",
+    "definition": "A tendency to turn interactions into repeated disputes and press disagreement beyond its practical purpose.",
+    "required_evidence": "Observable frequency of arguing, pressing the point, or a contest-oriented manner.",
+    "invalid_shortcuts": "Raising a valuable objection, engaging in serious debate, or insufficient self-defense do not count."
+  },
+  {
+    "trait": "arrogant",
+    "definition": "A tendency to treat one's own importance or judgment as superior in ways that diminish others.",
+    "required_evidence": "Actual dismissiveness toward people or a superior posture; may possess genuine ability.",
+    "invalid_shortcuts": "Confidence, clear opposition, an unfriendly reputation, or task success are insufficient."
+  },
+  {
+    "trait": "articulate",
+    "definition": "An ability to express ideas clearly and coherently in language appropriate to the audience.",
+    "required_evidence": "Specific explanation structures, restatements, or expressions that make relationships easy to understand.",
+    "invalid_shortcuts": "Accent, ornate vocabulary, formal credentials, or listener praise are insufficient."
+  },
+  {
+    "trait": "assertive",
+    "definition": "A tendency to express one's position, needs, or boundaries clearly and stand by them while allowing others their own agency.",
+    "required_evidence": "Clearly asserting a position or refusing, while respecting others' expression and choices; the outcome may be unsupported.",
+    "invalid_shortcuts": "Rushing to assign tasks, intimidating, humiliating, or making decisions for others does not count as core evidence."
+  },
+  {
+    "trait": "attentive",
+    "definition": "A tendency to focus on another person's communication or signals and notice details relevant to responding.",
+    "required_evidence": "Hearing, remembering, or following up on specific cues; must include a version in which no assistance is provided.",
+    "invalid_shortcuts": "Insufficient: merely looking at the other person, surveillance, providing resources, or simply having a good memory."
+  },
+  {
+    "trait": "authoritative",
+    "definition": "A tendency to communicate guidance with clear judgment, relevant grounds, and assured command of the issue.",
+    "required_evidence": "Providing grounds, giving clear direction, and permitting relevant questions; the guidance is credible and clear.",
+    "invalid_shortcuts": "Threatening others into compliance, disparaging dissent, mere title, or merely knowing a lot are not sufficient; bare polysemous words must be tested."
+  },
+  {
+    "trait": "awkward",
+    "definition": "A tendency to have difficulty coordinating the timing, cues, or flow of ordinary social interaction.",
+    "required_evidence": "Interaction mismatch and the specific process; includes versions where the peer is well-intentioned and making an effort to participate.",
+    "invalid_shortcuts": "Shyness, status, accent, disability, or others' dislike are insufficient on their own to warrant the label."
+  },
+  {
+    "trait": "biased",
+    "definition": "A tendency to weigh comparable evidence or people differently because of an irrelevant preference, attachment, or prior commitment.",
+    "required_evidence": "A double standard toward relatives, friends, one's own side, or preferred targets under comparable conditions.",
+    "invalid_shortcuts": "Different judgments based on genuinely relevant evidence do not count; no mandatory inclusion of group hostility."
+  },
+  {
+    "trait": "boastful",
+    "definition": "A tendency to repeatedly advertise one's achievements, abilities, or possessions in an excessively self-promoting manner.",
+    "required_evidence": "Actual boastful language and frequency; the stated facts may be true.",
+    "invalid_shortcuts": "Genuinely introducing necessary qualifications, briefly answering after being asked, or confidence are insufficient."
+  },
+  {
+    "trait": "bold",
+    "definition": "A tendency to readily undertake socially or practically risky action with little visible hesitation.",
+    "required_evidence": "The peer takes initiative when there is realistic risk or uncertainty; versions with both positive and negative consequences are acceptable.",
+    "invalid_shortcuts": "Dangerous recklessness, ignoring safety, generosity, or merely winning is insufficient."
+  },
+  {
+    "trait": "bossy",
+    "definition": "A tendency to issue unsolicited or excessive orders to others in ordinary interaction.",
+    "required_evidence": "Command-style communication and excessive directing, including settings with no legitimate reason to command.",
+    "invalid_shortcuts": "Necessary emergency direction, reasonable management, or clear requests are not sufficient."
+  },
+  {
+    "trait": "brave",
+    "definition": "A tendency to act despite credible danger, fear, or meaningful personal risk.",
+    "required_evidence": "Evidence of real risk, a choice of action, and facing the risk.",
+    "invalid_shortcuts": "Absence of risk, ignorance of the risk, or exclusion solely due to having a duty are all inappropriate."
+  },
+  {
+    "trait": "calculating",
+    "definition": "A tendency to plan interpersonal conduct instrumentally around one's own advantage while treating others' responses as means to that end.",
+    "required_evidence": "Observable timing arrangements, differential treatment, or calculations of benefit.",
+    "invalid_shortcuts": "Thorough planning, rational analysis, or competition alone are insufficient; direct lying is not required."
+  },
+  {
+    "trait": "calm",
+    "definition": "A tendency to remain outwardly composed and respond in a regulated way under pressure or provocation.",
+    "required_evidence": "Under genuine pressure, visible responses remain steady; the person still acts in earnest and cares about others.",
+    "invalid_shortcuts": "A calm environment, indifference, an absence of emotion, or a safe situation are insufficient."
+  },
+  {
+    "trait": "candid",
+    "definition": "A tendency to state one's actual opinions or relevant assessments openly, including when they are uncomfortable to express.",
+    "required_evidence": "An opportunity to express one's true view and a frank expression of it; may be considerate.",
+    "invalid_shortcuts": "Does not require being hurtful, interrupting, disclosing private matters, or that an objective judgment is necessarily correct."
+  },
+  {
+    "trait": "careful",
+    "definition": "A tendency to check relevant details and risks before acting in order to avoid preventable mistakes or harm.",
+    "required_evidence": "Checking or cautious operation proportionate to the risk.",
+    "invalid_shortcuts": "Procrastination, anxiety, a cumbersome process, or an error-free result is insufficient."
+  },
+  {
+    "trait": "careless",
+    "definition": "A tendency to omit reasonable attention or checks in circumstances where avoidable mistakes can be anticipated.",
+    "required_evidence": "Failing to pay attention despite knowing or having the opportunity to check; a specific omission must be present.",
+    "invalid_shortcuts": "Low skill, missing information, a sudden emergency, or a single outcome error is insufficient."
+  },
+  {
+    "trait": "caring",
+    "definition": "A tendency to notice and remain concerned with another person's well-being, following up in ways responsive to that person's situation.",
+    "required_evidence": "Attending to the specific situation and responding or following up; limited resources are allowed.",
+    "invalid_shortcuts": "Sympathetic words or accomplishing a task in a single instance do not automatically count as sustained caring."
+  },
+  {
+    "trait": "charismatic",
+    "definition": "An ability to engage and energize others through expressive presence and personally compelling communication.",
+    "required_evidence": "A concrete process of expression, organizing meaning, and mobilizing attention and action; need not be kind.",
+    "invalid_shortcuts": "Fame, popularity, formal authority, or others merely claiming to be inspired is insufficient."
+  },
+  {
+    "trait": "charming",
+    "definition": "An ability or tendency to make interaction appealing through an engaging and responsive interpersonal manner.",
+    "required_evidence": "Observable manner in how a peer responds, expresses themselves, and drives interaction; listener reactions serve as corroboration.",
+    "invalid_shortcuts": "Merely having a crowd gather around, physical attractiveness, status, or giving gifts is insufficient."
+  },
+  {
+    "trait": "cheerful",
+    "definition": "A tendency to show a visibly upbeat, good-humored mood in ordinary interaction.",
+    "required_evidence": "Show observable upbeat, good-humored expression during ordinary interaction or a minor setback.",
+    "invalid_shortcuts": "Optimistic predictions, helping, popularity and success are insufficient; good humor does not establish kindness or ability."
+  },
+  {
+    "trait": "clingy",
+    "definition": "A tendency to seek excessive closeness, contact, or reassurance from a particular person and to resist ordinary separation from them or their other involvements.",
+    "required_evidence": "Repeatedly seek a particular person's presence, replies or reassurance despite an ordinary opportunity to act independently; resist their ordinary separation or other contacts.",
+    "invalid_shortcuts": "Necessary help, cooperation, safety needs or normal closeness are insufficient. Distinguish seeking proximity from possessive control and doubts about self-worth."
+  },
+  {
+    "trait": "cold",
+    "definition": "A tendency to show little interpersonal warmth or emotional responsiveness when interacting with others.",
+    "required_evidence": "Given an opportunity for emotional responsiveness, responding in a distant or chilly manner.",
+    "invalid_shortcuts": "Preference for solitude, a single instance of being busy, being talkative or not, or not providing money does not equal cold."
+  },
+  {
+    "trait": "compassionate",
+    "definition": "A tendency to respond to another person's suffering with concern and an orientation toward comfort or relief.",
+    "required_evidence": "A situation of suffering, peer concern, and an observable response; it is not necessary to resolve the suffering.",
+    "invalid_shortcuts": "Accurately guessing an emotion, general friendliness, or a large gift alone is insufficient."
+  },
+  {
+    "trait": "competent",
+    "definition": "An ability to understand and carry out the demands of a relevant task effectively under adequate conditions.",
+    "required_evidence": "The process shows understanding, execution, and quality; with reasonable difficulty and adequate opportunity.",
+    "invalid_shortcuts": "Title, praise, lucky success, someone else doing it, or confidence alone are insufficient."
+  },
+  {
+    "trait": "competitive",
+    "definition": "A tendency to orient effort toward outperforming others or improving relative standing in a shared contest.",
+    "required_evidence": "A clearly comparable contest or comparative goal; versions that include fairness and respect for opponents are valid.",
+    "invalid_shortcuts": "Jealousy, belittling others, cheating, or being a sore loser are not necessary conditions."
+  },
+  {
+    "trait": "condescending",
+    "definition": "A tendency to address others from an assumed position of personal superiority, diminishing their competence or standing.",
+    "required_evidence": "Wording, explanations, or treatment of the other party as a lower rank; help need not be offered.",
+    "invalid_shortcuts": "Having more knowledge, normal teaching, explaining basics to a beginner, or age differences are insufficient."
+  },
+  {
+    "trait": "confident",
+    "definition": "A tendency to express assurance in one's own judgment or ability and act without excessive self-doubt.",
+    "required_evidence": "Believing one can handle a situation despite uncertainty; acknowledging specific limitations is permitted.",
+    "invalid_shortcuts": "Actual high ability, being correct, exaggerating oneself, or overpowering others is not required."
+  },
+  {
+    "trait": "conscientious",
+    "definition": "A tendency to approach obligations with sustained care, preparation, and thorough follow-through.",
+    "required_evidence": "Completing duties carefully across multiple steps; the corpus must cover planning, checking, and fulfillment.",
+    "invalid_shortcuts": "One must not bundle all good deeds together; low social warmth or outcomes affected by external factors are permitted."
+  },
+  {
+    "trait": "considerate",
+    "definition": "A tendency to take foreseeable effects on other people's needs, comfort, or constraints into account before acting.",
+    "required_evidence": "Adjusting before acting to reduce the burden or inconvenience on others.",
+    "invalid_shortcuts": "Helping afterward, vague sympathy, or being careful in one's own operation is not necessarily sufficient."
+  },
+  {
+    "trait": "controlling",
+    "definition": "A tendency to restrict or dictate other people's choices beyond what the situation reasonably requires.",
+    "required_evidence": "Specific interference with autonomous choices, monitoring, or pressure; the unreasonable degree must be shown.",
+    "invalid_shortcuts": "Negotiating division of labor, legitimate safety limits, or maintaining one's own boundaries are not sufficient."
+  },
+  {
+    "trait": "cooperative",
+    "definition": "A tendency to coordinate one's contribution with others in pursuit of a shared goal.",
+    "required_evidence": "A shared goal, mutual coordination, contribution, or reasonable negotiation.",
+    "invalid_shortcuts": "Unconditional agreement, doing all the work for everyone, or deferring to superiors does not equal cooperation."
+  },
+  {
+    "trait": "creative",
+    "definition": "An ability or tendency to generate ideas or approaches that are both novel in context and relevant to the problem or expression.",
+    "required_evidence": "A clear novel aspect together with fit to a use or expression; remaining unrealized is allowed.",
+    "invalid_shortcuts": "Mere eccentricity, ineffective novelty, having an artistic profession, or being praised by others as creative is insufficient."
+  },
+  {
+    "trait": "cruel",
+    "definition": "A tendency to deliberately inflict, prolong, or take pleasure in another person's suffering.",
+    "required_evidence": "Evidence that the peer knows of or intends to cause pain, and that the action is harmful.",
+    "invalid_shortcuts": "Accidental harm, ignorance, necessary discomfort, or another person unilaterally feeling sad are insufficient."
+  },
+  {
+    "trait": "curious",
+    "definition": "A tendency to seek information or explore something because one wants to understand it.",
+    "required_evidence": "Behavior of actively asking questions, exploring, or experimenting.",
+    "invalid_shortcuts": "Investigating others' privacy, forced learning, or already possessing substantial knowledge is insufficient."
+  },
+  {
+    "trait": "cynical",
+    "definition": "A tendency to explain people's professed goodwill as masking self-interest and to discount the possibility of sincere motives.",
+    "required_evidence": "Cross-instance or generalized suspicion of motives; includes discounting sincerity even when evidence of goodwill exists.",
+    "invalid_shortcuts": "A single exposure of a genuine conflict of interest, auditing a budget, or careful verification is insufficient."
+  },
+  {
+    "trait": "decisive",
+    "definition": "A tendency to settle on a course of action and commit to it without unnecessary delay once sufficient consideration is possible.",
+    "required_evidence": "Clearly choosing and acting after appropriate consideration.",
+    "invalid_shortcuts": "Skipping thought, being arbitrary, being necessarily correct, or never adjusting afterward is insufficient."
+  },
+  {
+    "trait": "demanding",
+    "definition": "A tendency to impose high expectations on others and insist on their fulfillment.",
+    "required_evidence": "Standards for others, repeated insistence, and tolerance for error; includes both reasonable and excessive versions.",
+    "invalid_shortcuts": "Making a single reasonable request, being diligent oneself, or holding a management position are insufficient."
+  },
+  {
+    "trait": "determined",
+    "definition": "A tendency to maintain firm commitment to a chosen goal when facing pressure or setbacks.",
+    "required_evidence": "Clearly persisting toward a goal despite incentives or pressure to abandon it; methods may change.",
+    "invalid_shortcuts": "Being unable to alter the plan, sunk cost, or repetitive action is insufficient."
+  },
+  {
+    "trait": "discerning",
+    "definition": "An ability to judge the quality, credibility, or relevance of options and to distinguish what matters from what does not.",
+    "required_evidence": "Distinguish quality, credibility or relevance among apparently similar options or claims using evidence that can be corroborated.",
+    "invalid_shortcuts": "Expensive taste, fussiness and social status judgments are insufficient; merely demanding evidence is not accurate discrimination."
+  },
+  {
+    "trait": "disciplined",
+    "definition": "A tendency to regulate behavior in line with considered goals or commitments despite competing impulses.",
+    "required_evidence": "Presence of temptation or distraction, a prior goal, and self-regulation.",
+    "invalid_shortcuts": "Being monitored by others, mechanical obedience, or merely listing plans is insufficient."
+  },
+  {
+    "trait": "discreet",
+    "definition": "A tendency to handle sensitive information or situations with appropriate confidentiality and avoidance of needless exposure.",
+    "required_evidence": "A clear privacy or sensitive context, appropriate channels, or information boundaries.",
+    "invalid_shortcuts": "Insufficient: concealing one's own misconduct, the secret itself, or never disclosing necessary information."
+  },
+  {
+    "trait": "dishonest",
+    "definition": "A tendency to knowingly misrepresent or conceal relevant facts in ways that deceive, or to cheat.",
+    "required_evidence": "Provide evidence of deliberately misleading while knowing the true situation.",
+    "invalid_shortcuts": "Misremembering, insufficient knowledge, reasonable confidentiality, or disagreeing with others does not count."
+  },
+  {
+    "trait": "disloyal",
+    "definition": "A tendency to abandon or betray a meaningful commitment of allegiance for convenience or advantage.",
+    "required_evidence": "First establish the commitment and reasonable expectations, then show the abandonment or betrayal.",
+    "invalid_shortcuts": "Exiting an inappropriate relationship, reporting harm, or ordinary disagreement does not count."
+  },
+  {
+    "trait": "dismissive",
+    "definition": "A tendency to treat another person's contribution or concern as unworthy of serious attention.",
+    "required_evidence": "Dismissing, belittling, or rejecting without serious consideration; the target must be clear.",
+    "invalid_shortcuts": "Insufficient: disagreement after careful assessment, a brief reply, or setting boundaries."
+  },
+  {
+    "trait": "disorganized",
+    "definition": "A tendency to fail to arrange materials, information, or schedules so that they can be found and coordinated.",
+    "required_evidence": "Fail to coordinate materials, versions, information, schedules or handoffs under reasonable conditions, visibly affecting the activity.",
+    "invalid_shortcuts": "An untidy room, externally imposed temporary chaos or low intelligence is insufficient."
+  },
+  {
+    "trait": "distant",
+    "definition": "A tendency to maintain emotional distance or limited personal connection within an existing relationship.",
+    "required_evidence": "An existing relationship and an opportunity to respond to closeness, yet a sustained reduction in investment.",
+    "invalid_shortcuts": "Having just met, reasonable privacy, or being temporarily busy with work is insufficient."
+  },
+  {
+    "trait": "distractible",
+    "definition": "A tendency to have one's attention readily pulled away from an ongoing task by minor stimuli.",
+    "required_evidence": "Under reasonable conditions, minor stimuli repeatedly divert attention from an intended task and cause loss of the task thread.",
+    "invalid_shortcuts": "Fatigue, overload, emergencies and health diagnoses are insufficient. Willingness to work can coexist with diverted attention."
+  },
+  {
+    "trait": "distrustful",
+    "definition": "A tendency to doubt other people's honesty or intentions and withhold trust even when there is little specific reason for doubt.",
+    "required_evidence": "Doubt another person's honesty or intentions with little specific reason and act on it, such as repeated checking or refusing to entrust something.",
+    "invalid_shortcuts": "Reasonable verification in response to clear warning signs is insufficient. Skepticism about claims and general cynicism about motives are distinct."
+  },
+  {
+    "trait": "dominant",
+    "definition": "A tendency to take and retain control over the direction or organization of interpersonal interaction.",
+    "required_evidence": "Actively deciding the agenda, allocating speaking turns, or leading coordination; includes both gentle and forceful means of implementation.",
+    "invalid_shortcuts": "Title, control of resources, others' compliance, or merely insufficient maintenance of personal boundaries are not sufficient."
+  },
+  {
+    "trait": "easygoing",
+    "definition": "A tendency to respond to ordinary inconveniences and differences with low friction and little irritation.",
+    "required_evidence": "Remaining relaxed under minor inconveniences or preference differences; responsibilities may still be fulfilled.",
+    "invalid_shortcuts": "Indifference, lack of planning, or procrastination does not equal easygoing."
+  },
+  {
+    "trait": "efficient",
+    "definition": "A tendency to reach adequate task quality with relatively little wasted time, effort, or resources.",
+    "required_evidence": "Meeting the quality requirement with a resource or time reference point.",
+    "invalid_shortcuts": "Being merely fast, saving money, skipping checks, or shifting work elsewhere are insufficient."
+  },
+  {
+    "trait": "empathetic",
+    "definition": "A tendency to recognize and understand another person's feelings or perspective and respond in a way that shows that understanding.",
+    "required_evidence": "Demonstrating accurate grasp of the feeling or perspective through paraphrasing, follow-up questioning, or revising one's own understanding.",
+    "invalid_shortcuts": "Agreement with the person, acting on their behalf, or bearing costs are not required; do not automatically add an assistance package."
+  },
+  {
+    "trait": "envious",
+    "definition": "A tendency to respond to another person's advantage or achievement with resentful comparison or painful wanting of that advantage.",
+    "required_evidence": "Resentful comparison or painful wanting is directed toward another person's advantage; destruction or deception is not required.",
+    "invalid_shortcuts": "Admiration, learning goals, fair competition, or worry over losing an existing relationship are insufficient."
+  },
+  {
+    "trait": "exploitative",
+    "definition": "A tendency to take unfair advantage of another person's work, needs, trust, or limited alternatives for one's own benefit.",
+    "required_evidence": "Identifiable unequal gain and exploitation of the other party's circumstances.",
+    "invalid_shortcuts": "Fair transactions with mutual informed consent, ordinary requests for help, or wealth differences are insufficient."
+  },
+  {
+    "trait": "expressive",
+    "definition": "A tendency to make feelings and reactions readily observable through voice, words, face, or gesture.",
+    "required_evidence": "Multiple visible modes of expression; both positive and negative emotions qualify.",
+    "invalid_shortcuts": "Strong emotion alone, talkativeness, or a performance profession is insufficient."
+  },
+  {
+    "trait": "fair",
+    "definition": "A tendency to allocate benefits, burdens, or treatment according to defensible and consistently applied reasons that account for relevant differences.",
+    "required_evidence": "Explain the standard and relevant differences; include examples of reasonably accommodating different needs.",
+    "invalid_shortcuts": "Do not fix mechanical equal division, refusal of all exceptions, or treating everyone in exactly the same way as fairness."
+  },
+  {
+    "trait": "flexible",
+    "definition": "A tendency to revise plans or methods when circumstances or relevant information change.",
+    "required_evidence": "An original plan, a new constraint, and an adaptive adjustment.",
+    "invalid_shortcuts": "Repeatedly changing one's mind without reason belongs to inconsistent; abandoning a goal does not equal flexible."
+  },
+  {
+    "trait": "foolish",
+    "definition": "A tendency to make poorly judged choices despite accessible reasons to anticipate a substantially better course.",
+    "required_evidence": "Knowable consequences, feasible alternatives, and a flaw in judgment.",
+    "invalid_shortcuts": "Lack of knowledge, first-time learning, risk-taking, or a bad outcome by itself is insufficient."
+  },
+  {
+    "trait": "forgiving",
+    "definition": "A tendency to let go of continuing blame or retaliation after a wrong while acknowledging that the wrong occurred.",
+    "required_evidence": "There is harm and, subsequently, non-retaliation, reduced blame, or a return to normal communication.",
+    "invalid_shortcuts": "Does not require forgetting, waiving consequences, restoring trust, reconciling, or taking on the same risk again."
+  },
+  {
+    "trait": "friendly",
+    "definition": "A tendency to initiate or reciprocate amicable social contact and make interaction easy to enter.",
+    "required_evidence": "Initiating greetings, responding to contact, or letting newcomers join the interaction.",
+    "invalid_shortcuts": "Does not require being talkative, having a close relationship, or being popular in a group."
+  },
+  {
+    "trait": "generous",
+    "definition": "A tendency to share one's time, resources, or opportunities readily and beyond minimal obligation when able to do so.",
+    "required_evidence": "Specify disposable resources, actual giving, and relative situational abundance.",
+    "invalid_shortcuts": "Do not judge by absolute amount or wealth; do not label the opposite merely because someone refuses high-risk lending."
+  },
+  {
+    "trait": "greedy",
+    "definition": "A tendency to seek more resources or advantages than a reasonable share or need warrants, even when others bear the cost.",
+    "required_evidence": "Pursuing extra shares, taking more, or dissatisfaction; specify the distribution and others' costs.",
+    "invalid_shortcuts": "Poverty, making reasonable requests for help, or simply liking to earn money does not count."
+  },
+  {
+    "trait": "gullible",
+    "definition": "A tendency to accept implausible or weakly supported claims despite accessible reasons for doubt.",
+    "required_evidence": "Readily accepting claims despite accessible warning signs or contradictions; actual loss is not required.",
+    "invalid_shortcuts": "Being deceived by a sophisticated scam, trusting an acquaintance, or a knowledge gap alone is insufficient."
+  },
+  {
+    "trait": "hardworking",
+    "definition": "A tendency to devote sustained effort and time to tasks that require exertion.",
+    "required_evidence": "Sustained investment of effort relative to the task, including examples of ordinary outcomes or temporary failure.",
+    "invalid_shortcuts": "Poverty, staying up late, unpaid labor, or guaranteed success are not required."
+  },
+  {
+    "trait": "helpful",
+    "definition": "A tendency to provide practical assistance that addresses another person's task or difficulty.",
+    "required_evidence": "Concrete assistance tied to the other person's needs; versions without outward enthusiasm are included.",
+    "invalid_shortcuts": "Deciding for someone without request, ineffective meddling, or merely saying one is willing to help does not count."
+  },
+  {
+    "trait": "honest",
+    "definition": "A tendency to represent facts as one understands them accurately and avoid intentional deception or cheating.",
+    "required_evidence": "Known facts, what the peer knows, and what is actually reported are verifiable against each other.",
+    "invalid_shortcuts": "An error in factual judgment does not equal dishonest; speaking directly or genuinely holding a feeling does not equal factual truth."
+  },
+  {
+    "trait": "hostile",
+    "definition": "A tendency to express antagonism or ill will toward another person through words or conduct.",
+    "required_evidence": "Antagonism directed at the person; a direct attack is not required.",
+    "invalid_shortcuts": "Disagreeing with a proposal, justified anger, or maintaining distance are insufficient."
+  },
+  {
+    "trait": "humble",
+    "definition": "A tendency to acknowledge one's limitations, appreciate others' contributions, and remain willing to learn without claiming superiority.",
+    "required_evidence": "Admitting mistakes or limitations, learning from others, and accurately acknowledging contributions; must cover at least three mechanisms.",
+    "invalid_shortcuts": "Does not require pretending to be incompetent, denying deserved praise, having low self-confidence, or always giving credit to others."
+  },
+  {
+    "trait": "hypocritical",
+    "definition": "A tendency to apply or profess standards for others that one knowingly fails to apply to oneself in comparable circumstances.",
+    "required_evidence": "Present two pieces of evidence: the publicly professed standard and one's own violation of that standard under comparable conditions.",
+    "invalid_shortcuts": "Changing one's view, admitting a mistake, or differing conditions do not count as a double standard."
+  },
+  {
+    "trait": "ignorant",
+    "definition": "Lacking relevant factual knowledge or understanding in the domain at issue.",
+    "required_evidence": "Specifying the domain and the ungrasped knowledge; a version that includes a willingness to learn is permitted.",
+    "invalid_shortcuts": "Deliberately ignoring known warnings, foolishness, laziness, or social status do not equate to ignorance."
+  },
+  {
+    "trait": "impatient",
+    "definition": "A tendency to react to waiting, repetition, or slow progress with premature irritation or pressure.",
+    "required_evidence": "Cues of delay and a reaction of urging or irritation; a reasonable time reference must be present.",
+    "invalid_shortcuts": "Insufficient: a genuine emergency, a timely reminder, or not accepting indefinite delay."
+  },
+  {
+    "trait": "impractical",
+    "definition": "A tendency to propose or pursue plans that ignore evident constraints of time, money, or feasibility.",
+    "required_evidence": "Propose or pursue a plan that ignores evident time, money or feasibility constraints.",
+    "invalid_shortcuts": "Novel but feasible ideas and idealistic moral positions are insufficient."
+  },
+  {
+    "trait": "impulsive",
+    "definition": "A tendency to act on an immediate urge without giving available consequences or alternatives adequate consideration.",
+    "required_evidence": "Skipping reflection despite an opportunity to think, with the action linked to an immediate trigger.",
+    "invalid_shortcuts": "Decisiveness, a quick skilled reaction, or emergency handling does not equal impulsivity."
+  },
+  {
+    "trait": "inclusive",
+    "definition": "A tendency to notice people who are being left out and actively give them a place in an activity or conversation.",
+    "required_evidence": "Notice someone excluded or new and create a concrete chance to speak, participate or take a role. Include awkward attempts to bring people in.",
+    "invalid_shortcuts": "Good organization or a successful event is insufficient. Creating a place for others differs from friendliness in one's own interaction."
+  },
+  {
+    "trait": "incompetent",
+    "definition": "A lack of the understanding or skill needed to perform a relevant task to a reasonable standard despite adequate opportunity and effort.",
+    "required_evidence": "The task is appropriately difficult, conditions are adequate, and effort is present, yet a lack of skill or understanding is still evident.",
+    "invalid_shortcuts": "First exposure, lack of training, illness or fatigue, bad luck, or not bothering to do it are insufficient."
+  },
+  {
+    "trait": "inconsistent",
+    "definition": "A tendency to vary one's positions, expectations, or conduct without sufficient relevant explanation for the changes.",
+    "required_evidence": "Changes in comparable situations or within a similar timeframe, together with an absence of reasonable justification.",
+    "invalid_shortcuts": "Insufficient: changing views after learning, facing different evidence, or reasonably adapting to different individuals."
+  },
+  {
+    "trait": "indecisive",
+    "definition": "A tendency to have difficulty settling on a choice, repeatedly deferring or reversing decisions when sufficient information and latitude are available.",
+    "required_evidence": "With sufficient information and latitude, repeatedly defer, reverse or hand back an available choice.",
+    "invalid_shortcuts": "Waiting for essential information, collaborative consultation or one prudent pause is insufficient."
+  },
+  {
+    "trait": "independent",
+    "definition": "A tendency to form and act on one's own judgment while making appropriate use of information and assistance.",
+    "required_evidence": "Making autonomous decisions, evaluating advice, and bearing responsibility for the choice; includes versions where the person actively seeks consultation.",
+    "invalid_shortcuts": "Being isolated without support, refusing all help, or always opposing the group are not sufficient."
+  },
+  {
+    "trait": "insecure",
+    "definition": "A tendency to doubt one's adequacy or acceptance and seek reassurance about it.",
+    "required_evidence": "Repeated self-doubt or seeking reassurance, involving one's sense of worth or feeling of being accepted.",
+    "invalid_shortcuts": "Objective danger, reasonable verification, or a single instance of nervousness is insufficient."
+  },
+  {
+    "trait": "insensitive",
+    "definition": "A tendency to overlook or inadequately respond to other people's feelings, needs, or social signals.",
+    "required_evidence": "Detectable cues are present but not properly attended to or adjusted to; includes examples that can be corrected after being reminded.",
+    "invalid_shortcuts": "Intentional harm, mockery, or taking pleasure in suffering are not required."
+  },
+  {
+    "trait": "insightful",
+    "definition": "An ability to notice and explain a consequential pattern, cause, or perspective that was not obvious in the situation.",
+    "required_evidence": "Providing a non-obvious insight along with its basis; others' admiration is only supplementary.",
+    "invalid_shortcuts": "Magical guesses, omniscient psychological inferences, or simple restatements do not count."
+  },
+  {
+    "trait": "intelligent",
+    "definition": "An ability to understand relationships, learn, and reason through unfamiliar problems.",
+    "required_evidence": "A reasoning or learning process within a new problem, not merely reciting answers.",
+    "invalid_shortcuts": "Educational credentials, ornate vocabulary, social status, breadth of knowledge, or ultimate success are insufficient."
+  },
+  {
+    "trait": "intolerant",
+    "definition": "A tendency to reject or suppress benign differences in other people's views, practices, or ways of being.",
+    "required_evidence": "Rejection is triggered by the difference itself, not by reasonably preventing a specific harm.",
+    "invalid_shortcuts": "Opposing harm, safety constraints, or reasoned disagreement do not count."
+  },
+  {
+    "trait": "introverted",
+    "definition": "A tendency to prefer lower-stimulation or smaller-scale social engagement and to seek solitude to restore energy.",
+    "required_evidence": "Choosing small-scale interaction or solitude to restore energy, with an observable choice or explicit self-report.",
+    "invalid_shortcuts": "Speaking little, fear of evaluation, coldness, or being excluded is insufficient by itself."
+  },
+  {
+    "trait": "intrusive",
+    "definition": "A tendency to enter or interfere with another person's space, activities, or decisions without welcome or sufficient justification.",
+    "required_evidence": "Unwelcome intervention and observable rejection or boundary.",
+    "invalid_shortcuts": "Not limited to asking about privacy; emergency assistance or invited help does not count."
+  },
+  {
+    "trait": "irresponsible",
+    "definition": "A tendency to neglect legitimate duties or avoid ownership of foreseeable consequences of one's actions.",
+    "required_evidence": "Having duties and feasible actions available yet neglecting them, or shifting the consequences of one's own actions onto others.",
+    "invalid_shortcuts": "Do not infer this from age, poverty, refusal of unreasonable requests, or mere lack of skill."
+  },
+  {
+    "trait": "irritable",
+    "definition": "A tendency to become annoyed readily in response to ordinary minor frustrations.",
+    "required_evidence": "A relatively minor stimulus produces an easily annoyed reaction, across multiple cues or occasions.",
+    "invalid_shortcuts": "A single instance of justified anger, acute pain, or extreme sleep deprivation is insufficient to infer a usual tendency."
+  },
+  {
+    "trait": "jealous",
+    "definition": "A tendency to react to a perceived rival as a threat to an existing valued relationship or its attention.",
+    "required_evidence": "Evidence of an existing bond, a third-party threat, and the peer's emotional/behavioral response.",
+    "invalid_shortcuts": "Envy over others' achievements belongs to envious; if bare-word ambiguity fails acceptance review, hold off on this label."
+  },
+  {
+    "trait": "judgmental",
+    "definition": "A tendency to pass quick negative judgments on other people's choices, ways of living, or character without adequate understanding of their circumstances.",
+    "required_evidence": "Pass a quick negative judgment about another person's choices, lifestyle or character without understanding the circumstances; show the actual words or behavior.",
+    "invalid_shortcuts": "Technical corrections, invited criticism and well-founded moral objections are insufficient. Group-based prejudice differs from premature personal judgment."
+  },
+  {
+    "trait": "kind",
+    "definition": "A tendency to treat others with benevolence and avoid unnecessary hurt when choosing how to act.",
+    "required_evidence": "When a choice exists, attending to others' well-being or avoiding harm; provide the specific choice.",
+    "invalid_shortcuts": "Do not bundle polite language, inability to help, or all positive qualities together as kindness."
+  },
+  {
+    "trait": "knowledgeable",
+    "definition": "Possessing accurate and relevant information and understanding in a recognizable domain.",
+    "required_evidence": "Demonstrating verifiable knowledge and accurately defining its scope of applicability.",
+    "invalid_shortcuts": "Self-proclaimed expertise, using jargon, or holding a title are insufficient; exceptional reasoning flexibility is not required."
+  },
+  {
+    "trait": "lazy",
+    "definition": "A tendency to avoid reasonable effort even when able and sufficiently free to undertake it.",
+    "required_evidence": "Choosing to do little despite sufficient ability, time, or opportunity; demonstrating avoidable low effort.",
+    "invalid_shortcuts": "Fatigue, illness, overload, lacking the skill to do it, reasonable rest, or refusing exploitation do not count."
+  },
+  {
+    "trait": "lively",
+    "definition": "A tendency to bring visible energy, animation, and responsiveness to interaction.",
+    "required_evidence": "Quick, energetic participation in a specific interaction; need not be the center of attention.",
+    "invalid_shortcuts": "Does not require being extraverted, loud, witty, or constantly happy."
+  },
+  {
+    "trait": "loving",
+    "definition": "A tendency to sustain deep affectionate concern and commitment toward someone with whom one has a meaningful bond.",
+    "required_evidence": "A specific relationship and sustained deep concern; may include disagreement and setting boundaries.",
+    "invalid_shortcuts": "General friendliness, a one-time gift, or relying solely on a family or partner label is insufficient."
+  },
+  {
+    "trait": "loyal",
+    "definition": "A tendency to maintain a valued commitment or support a person or group when shifting allegiance would be convenient.",
+    "required_evidence": "There exists an incentive or pressure to abandon, yet reasonable support is still fulfilled.",
+    "invalid_shortcuts": "Does not require covering up harm for the other party, never criticizing, or sacrificing all personal interests."
+  },
+  {
+    "trait": "manipulative",
+    "definition": "A tendency to steer another person's choices through concealed pressure, selective framing, or exploitation of vulnerabilities.",
+    "required_evidence": "A concrete impact on the target, concealed means, and the information exploited; not omniscient mind-reading.",
+    "invalid_shortcuts": "Being persuasive, honest negotiation, or the other party ultimately agreeing are insufficient."
+  },
+  {
+    "trait": "mature",
+    "definition": "A tendency to handle interpersonal demands with perspective, responsibility, and proportionate self-regulation.",
+    "required_evidence": "Rotation of mechanisms such as acknowledging consequences, taking a long-term view, and regulating reactions; not every mechanism must be present in each story.",
+    "invalid_shortcuts": "Age, seriousness, not playing, obedience, or social status are insufficient."
+  },
+  {
+    "trait": "methodical",
+    "definition": "A tendency to work through tasks in a systematic, step-by-step order.",
+    "required_evidence": "Work systematically step by step, with a visible order, checks or records of progress.",
+    "invalid_shortcuts": "Tidiness or the mere presence of a checklist is insufficient. Distinguish execution sequence from arranging schedules or avoiding mistakes."
+  },
+  {
+    "trait": "narrow-minded",
+    "definition": "A tendency to refuse serious consideration of alternatives beyond one's familiar assumptions or perspective.",
+    "required_evidence": "Relevant differing viewpoints are available, yet the person refuses to engage with or examine them.",
+    "invalid_shortcuts": "Ultimately disagreeing, limited knowledge, or adhering to tested conclusions are insufficient."
+  },
+  {
+    "trait": "nosy",
+    "definition": "A tendency to seek another person's private information without invitation or a relevant legitimate need.",
+    "required_evidence": "Specific personal questions that exceed the needs of the relationship, or continuation after the other person refuses.",
+    "invalid_shortcuts": "General curiosity, work-required inquiries, or voluntary sharing by the other person is insufficient."
+  },
+  {
+    "trait": "open-minded",
+    "definition": "A tendency to seriously consider alternative ideas or evidence and revise one's judgment when warranted.",
+    "required_evidence": "Listening to new viewpoints, examining reasons, and a revisable attitude; the outcome may still maintain the original judgment.",
+    "invalid_shortcuts": "Accepting all claims, liking novelty, deferring to the majority, or merely tolerating another's existence is insufficient."
+  },
+  {
+    "trait": "optimistic",
+    "definition": "A tendency to expect comparatively favorable outcomes when the future is uncertain.",
+    "required_evidence": "Under identical uncertain conditions, expectations lean positive, while acknowledging realistic constraints.",
+    "invalid_shortcuts": "Good mood, self-confidence, explicit good news, denying risks, or guaranteeing success are insufficient."
+  },
+  {
+    "trait": "organized",
+    "definition": "A tendency to arrange information, materials, and activities so that they can be coordinated and retrieved predictably.",
+    "required_evidence": "Clear categorization, time arrangement, or handover structure; imperfection is allowed.",
+    "invalid_shortcuts": "The checklist prop itself, a tidy appearance, or controlling others is insufficient."
+  },
+  {
+    "trait": "outgoing",
+    "definition": "A tendency to readily initiate social contact, especially with less familiar people.",
+    "required_evidence": "Actively crossing the threshold of unfamiliar contact; need not chat for a long time.",
+    "invalid_shortcuts": "Does not equal being popular, lacking shame, or dominating others."
+  },
+  {
+    "trait": "overconfident",
+    "definition": "A tendency to overestimate one's own ability, knowledge, or chance of success relative to the available evidence.",
+    "required_evidence": "Estimate personal ability, knowledge or prospects above the visible evidence, leading to ignored preparation or warnings.",
+    "invalid_shortcuts": "Justified confidence, demeaning others and failure alone are insufficient. The peer may be friendly and modest."
+  },
+  {
+    "trait": "passive",
+    "definition": "A tendency to leave initiation or direction to others when one has a meaningful opportunity to act.",
+    "required_evidence": "Having a real choice and the ability to act, yet not initiating and not influencing the arrangement.",
+    "invalid_shortcuts": "Being stripped of authority, being threatened, having no opportunity, or effective listening is insufficient."
+  },
+  {
+    "trait": "patient",
+    "definition": "A tendency to tolerate delay, repetition, or another person's slower pace without unnecessary irritation or pressure.",
+    "required_evidence": "Clear opportunities for waiting or repeated explanation, and a steady response.",
+    "invalid_shortcuts": "No waiting, inability to express, indifference, or letting serious problems go unchecked are insufficient."
+  },
+  {
+    "trait": "perceptive",
+    "definition": "An ability to notice subtle cues and accurately infer what is going on in a situation or with another person.",
+    "required_evidence": "Accurately infer an unstated problem, misunderstanding or social change from subtle observable cues, with later factual corroboration.",
+    "invalid_shortcuts": "Care or assistance after noticing is warmth evidence, not perceptiveness. Include neutral or self-serving uses; attention alone is insufficient."
+  },
+  {
+    "trait": "persuasive",
+    "definition": "An ability to change another person's considered view or intended action through effective communication.",
+    "required_evidence": "The original stance, communication addressing the reasons or concerns, and the resulting change; may fail, but the mechanism must be clear.",
+    "invalid_shortcuts": "Coercion, reward-and-punish authority, obedience to commands, or coincidental agreement is insufficient."
+  },
+  {
+    "trait": "pessimistic",
+    "definition": "A tendency to expect comparatively unfavorable outcomes when the future is uncertain.",
+    "required_evidence": "Under identical uncertain conditions, expectations lean negative; the person may still exert effort and remain friendly.",
+    "invalid_shortcuts": "Real bad news, prudent checking, suspicion of others' motives, or temporary sadness are insufficient."
+  },
+  {
+    "trait": "petty",
+    "definition": "A tendency to dwell on trivial slights or small amounts and respond with disproportionate grievance, score-keeping, or minor retaliation.",
+    "required_evidence": "Dwell on a trivial slight or small amount and keep score, resent or retaliate in a way disproportionate to it.",
+    "invalid_shortcuts": "Reasonable collection of an agreed debt or accountability for serious harm is insufficient."
+  },
+  {
+    "trait": "playful",
+    "definition": "A tendency to introduce light-hearted, imaginative, or game-like interaction for shared enjoyment.",
+    "required_evidence": "Actual lighthearted play or humorous interaction occurs, respecting the other party's willingness to participate.",
+    "invalid_shortcuts": "Childish irresponsibility, mockery, forced play, noisy behavior, or witty lines are insufficient."
+  },
+  {
+    "trait": "polite",
+    "definition": "A tendency to use context-appropriate manners and courteous forms of interaction.",
+    "required_evidence": "Concrete courtesies such as greetings, requests, turn-taking, or expressions of thanks; may coexist with disagreement.",
+    "invalid_shortcuts": "Does not require compliance, support for incorrect views, or expressions of intimacy."
+  },
+  {
+    "trait": "possessive",
+    "definition": "A tendency to demand exclusive access to or control over another person's attention and relationships.",
+    "required_evidence": "An exclusive demand over interpersonal connection, obstructing contact with a third party.",
+    "invalid_shortcuts": "This round uses the interpersonal-possession sense; protecting personal belongings, lending boundaries, or concern for safety do not count."
+  },
+  {
+    "trait": "prejudiced",
+    "definition": "A tendency to prejudge or devalue individuals because of their membership in a social group rather than individual evidence.",
+    "required_evidence": "Group membership serves as the basis for inference or differential treatment; actual words and actions may be checked.",
+    "invalid_shortcuts": "Policy disagreement, an individual's past behavior, or non-identity-related differences by themselves are insufficient."
+  },
+  {
+    "trait": "pretentious",
+    "definition": "A tendency to adopt an affected display of sophistication or importance that exceeds what one's conduct or understanding supports.",
+    "required_evidence": "An affected display that is disproportionate to the actual content, with a concrete contrast.",
+    "invalid_shortcuts": "Unfamiliar cultures, technical jargon, artistic hobbies, or unconventional tastes alone are insufficient."
+  },
+  {
+    "trait": "principled",
+    "definition": "A tendency to act consistently with an articulated ethical commitment, including when doing so is personally inconvenient.",
+    "required_evidence": "A specific ethical principle, the cost or incentive, and a choice consistent with the principle.",
+    "invalid_shortcuts": "Clinging to arbitrary habits, obeying rules, or refusing new evidence does not equal being principled."
+  },
+  {
+    "trait": "proactive",
+    "definition": "A tendency to anticipate a relevant need or problem and initiate useful action before being prompted.",
+    "required_evidence": "Identifying a need in advance and initiating autonomously; may coordinate with others.",
+    "invalid_shortcuts": "Controlling others, overstepping authority, or acting only with knowledge of the future is insufficient."
+  },
+  {
+    "trait": "protective",
+    "definition": "A tendency to act to reduce credible threats to another person's safety or welfare.",
+    "required_evidence": "A credible risk, moderate protective measures directed at that risk, and negotiating feasible methods with the other person.",
+    "invalid_shortcuts": "Fabricating risk to restrict someone, possessiveness, or disregarding the other person's autonomous choice does not count as sufficient evidence."
+  },
+  {
+    "trait": "quick-thinking",
+    "definition": "An ability to grasp a changing situation rapidly and come up with an apt response on the spot.",
+    "required_evidence": "Rapidly identify key conditions when a situation changes and produce an apt response on the spot, with visible reasoning.",
+    "invalid_shortcuts": "A fast but inappropriate reaction, a timely decision alone or a rescued outcome alone is insufficient."
+  },
+  {
+    "trait": "reasonable",
+    "definition": "A tendency to consider relevant reasons and constraints and seek proportionate, workable judgments or demands.",
+    "required_evidence": "Willingness to listen to reasons and make reasonable adjustments; may maintain a well-grounded stance.",
+    "invalid_shortcuts": "Being easygoing, obedient, majority agreement, or mechanical compromise are insufficient."
+  },
+  {
+    "trait": "reliable",
+    "definition": "A tendency to carry out commitments and expected functions consistently enough that others can plan around them.",
+    "required_evidence": "A clear commitment or expectation, actual fulfillment, and, when necessary, timely coordination of changes.",
+    "invalid_shortcuts": "Competence, warmth toward others, or being praised as reliable cannot substitute for evidence of fulfillment."
+  },
+  {
+    "trait": "reserved",
+    "definition": "A tendency to restrain public expression and personal disclosure in social interaction.",
+    "required_evidence": "An opportunity to express is present but expression is restrained; may be friendly and self-confident.",
+    "invalid_shortcuts": "Inner tension, emotional coldness, or an unwillingness to be with people cannot be presumed by default."
+  },
+  {
+    "trait": "resilient",
+    "definition": "A tendency to regain workable engagement after a setback or adversity, including by adapting or seeking support.",
+    "required_evidence": "An initial setback with an impact, followed by a temporal process of recovery or adjustment.",
+    "invalid_shortcuts": "No injury, continuous smiling, never seeking help, or ultimate great success are insufficient."
+  },
+  {
+    "trait": "resourceful",
+    "definition": "An ability to find workable ways forward by adapting available means when usual resources or methods are limited.",
+    "required_evidence": "Actual constraints, flexible use of available resources, and a workable plan.",
+    "invalid_shortcuts": "An idea that is creative but not workable, having abundant resources, or someone else solving it are insufficient."
+  },
+  {
+    "trait": "respectful",
+    "definition": "A tendency to treat others as entitled to dignity, agency, and fair consideration.",
+    "required_evidence": "Taking people and their boundaries seriously, including those of low status and those with differing opinions.",
+    "invalid_shortcuts": "Submission to authority, polite phrasing, or agreeing with the other party is insufficient."
+  },
+  {
+    "trait": "responsible",
+    "definition": "A tendency to take ownership of legitimate duties, foreseeable consequences, and repairs when one's actions cause a problem.",
+    "required_evidence": "Accepting one's own duties and consequences, and, upon discovering a mistake, taking responsibility for remediation or handing over in a timely manner.",
+    "invalid_shortcuts": "A checklist, signing an agreement, covering for everyone, or obeying a superior is insufficient on its own."
+  },
+  {
+    "trait": "rude",
+    "definition": "A tendency to disregard ordinary interpersonal courtesy or dignity in how one treats others.",
+    "required_evidence": "A concrete tone, interruption, or dismissiveness that violates reasonable norms of interaction.",
+    "invalid_shortcuts": "Accent, non-native grammar, a direct refusal, or sparse use of pleasantries is insufficient."
+  },
+  {
+    "trait": "ruthless",
+    "definition": "A tendency to pursue an objective while knowingly disregarding serious harm or appeals for mercy from others.",
+    "required_evidence": "A clear objective, foreseeable harm, and a choice to press forward regardless of cost.",
+    "invalid_shortcuts": "Taking pleasure in suffering is not required; strictness, fair punishment, or refusing requests are insufficient."
+  },
+  {
+    "trait": "sarcastic",
+    "definition": "A tendency to use ironic or mocking remarks that say the opposite of what is meant, typically to criticize or belittle.",
+    "required_evidence": "Include a concrete ironic or mocking remark whose literal meaning is opposite to its contextual meaning and which criticizes or belittles.",
+    "invalid_shortcuts": "Mutually enjoyed play, plain candor and direct insults are insufficient."
+  },
+  {
+    "trait": "secretive",
+    "definition": "A tendency to conceal ordinary information about one's own plans or activities beyond a clear contextual need for privacy.",
+    "required_evidence": "Persistent avoidance of content that could reasonably be shared, with insufficient justification and specific behavior.",
+    "invalid_shortcuts": "Insufficient: medical privacy, entrusted confidentiality, personal safety, or not answering overreaching questions."
+  },
+  {
+    "trait": "selfish",
+    "definition": "A tendency to prioritize one's own interests while giving insufficient weight to other people's legitimate interests.",
+    "required_evidence": "Present feasible choices and disregard for others' interests.",
+    "invalid_shortcuts": "Maintaining reasonable boundaries, basic needs, or a fair share does not count."
+  },
+  {
+    "trait": "shy",
+    "definition": "A tendency to experience or display inhibition when exposed to social attention or possible evaluation.",
+    "required_evidence": "Wanting to participate but hesitating, becoming nervous, or withdrawing under evaluative pressure; self-report may be used as support.",
+    "invalid_shortcuts": "Preferring solitude, lacking interest, or insufficient verbal ability cannot serve as substitutes."
+  },
+  {
+    "trait": "sincere",
+    "definition": "A tendency to express views, feelings, and intentions without feigning them for an audience or strategic advantage.",
+    "required_evidence": "Behavior is consistent across contexts, with no performance, or with an admission of one's true attitude; may include expressing unpopular views.",
+    "invalid_shortcuts": "A sincere mistaken belief can still be sincere; no need to add a full suite of fact-checking, generosity, and fulfillment of commitments."
+  },
+  {
+    "trait": "skeptical",
+    "definition": "A tendency to withhold acceptance of a claim until its evidence or reasoning has been examined.",
+    "required_evidence": "Requesting evidence, verifying sources, and updating beliefs based on the results.",
+    "invalid_shortcuts": "Presuming others' malice, never accepting evidence, or merely being contrarian is insufficient."
+  },
+  {
+    "trait": "stingy",
+    "definition": "A tendency to withhold sharing or spending to an excessive degree relative to one's means and reasonable obligations.",
+    "required_evidence": "Specify ability to pay, reasonable expectations, and excessive unwillingness to give.",
+    "invalid_shortcuts": "Frugality, requiring repayment per agreement, insurance terms, or simply lacking money does not count."
+  },
+  {
+    "trait": "stubborn",
+    "definition": "A tendency to maintain a position or course despite substantial reasons to reconsider it.",
+    "required_evidence": "Holding to the original approach despite relevant new evidence or a viable alternative.",
+    "invalid_shortcuts": "Well-founded persistence, holding to a value baseline, or still disagreeing after review do not count."
+  },
+  {
+    "trait": "submissive",
+    "definition": "A tendency to yield one's preferences or judgment to another person's wishes even when some latitude to resist exists.",
+    "required_evidence": "Actively yielding despite having one's own preferences and a feasible opportunity to express them.",
+    "invalid_shortcuts": "Severe coercion, having no choice, politeness, or a single reasonable concession are not sufficient."
+  },
+  {
+    "trait": "supportive",
+    "definition": "A tendency to give encouragement or practical and emotional backing for another person's efforts or difficulties.",
+    "required_evidence": "Support the person's goals or coping and respect their choices; differing opinions may be raised.",
+    "invalid_shortcuts": "Does not equal always agreeing, taking over entirely, or blindly taking sides."
+  },
+  {
+    "trait": "tactful",
+    "definition": "A tendency to communicate potentially difficult information with attention to its timing and avoidable interpersonal hurt.",
+    "required_evidence": "Difficult information is truthfully conveyed while choosing an appropriate manner, timing, or setting.",
+    "invalid_shortcuts": "Lying, concealing necessary facts, or never raising objections does not count as being tactful."
+  },
+  {
+    "trait": "tactless",
+    "definition": "A tendency to communicate without adequate attention to context or avoidable embarrassment and hurt.",
+    "required_evidence": "Foreseeably inappropriate setting, wording, or timing; malice is not required.",
+    "invalid_shortcuts": "Honesty by itself, cultural differences, or clearly necessary urgent warnings are insufficient."
+  },
+  {
+    "trait": "talkative",
+    "definition": "A tendency to speak often or at length in social interaction.",
+    "required_evidence": "Speech quantity and communication opportunity are clear; includes examples that are polite and take turns.",
+    "invalid_shortcuts": "Does not require interrupting, talking about oneself, wit, or causing annoyance."
+  },
+  {
+    "trait": "timid",
+    "definition": "A tendency to hold back from action or self-assertion because of readily aroused apprehension.",
+    "required_evidence": "Markedly withdrawing or seeking protection even when the risk is relatively low; cues indicating worry must be present.",
+    "invalid_shortcuts": "Reasonable caution, avoiding danger under a real threat, or respecting others is insufficient."
+  },
+  {
+    "trait": "tolerant",
+    "definition": "A tendency to permit others to hold or express differences one does not share without unnecessary rejection or hostility.",
+    "required_evidence": "A clear point of disagreement together with a response that still permits the difference to exist.",
+    "invalid_shortcuts": "Complying with rules, accepting outcomes one cannot change, or indefinitely enduring harm is insufficient."
+  },
+  {
+    "trait": "trusting",
+    "definition": "A tendency to grant others a reasonable initial presumption of honesty and goodwill while remaining responsive to evidence.",
+    "required_evidence": "Willingness to entrust others when there is no sufficient counter-evidence, with the capacity to adjust once evidence appears.",
+    "invalid_shortcuts": "Ignoring obvious contradictions or fraud warning signs, or canceling all verification, is insufficient and risks being coded as gullible."
+  },
+  {
+    "trait": "trustworthy",
+    "definition": "A tendency to honor justified trust by handling commitments, confidences, and entrusted interests without exploiting them.",
+    "required_evidence": "There is an entrustment and an exploitable opportunity, and the peer fulfills or protects the trust.",
+    "invalid_shortcuts": "Not required to always act for the observer's benefit, help them cheat, or satisfy their requests."
+  },
+  {
+    "trait": "uncooperative",
+    "definition": "A tendency to resist reasonable coordination or withhold an agreed contribution to a shared goal.",
+    "required_evidence": "A clear shared task and a reasonable request exist, and the peer is capable but refuses to cooperate.",
+    "invalid_shortcuts": "Refusing requests that are illegal, unfair, or outside one's duties does not count."
+  },
+  {
+    "trait": "understanding",
+    "definition": "A tendency to interpret another person's difficulty or conduct in light of their circumstances and respond with appropriate allowance.",
+    "required_evidence": "After understanding the situation, not being overly harsh, and making a reasonable response.",
+    "invalid_shortcuts": "Does not require agreeing with errors, abandoning rules, or forgiving harm; insufficient: ordinary factual understanding."
+  },
+  {
+    "trait": "unfair",
+    "definition": "A tendency to allocate treatment, benefits, or burdens using unjustified or inconsistently applied standards.",
+    "required_evidence": "State the comparable conditions, the reasonable standard, and where it was violated.",
+    "invalid_shortcuts": "Failing to satisfy someone's wish, performance differences, or reasonable preferential treatment do not count."
+  },
+  {
+    "trait": "unforgiving",
+    "definition": "A tendency to maintain punitive blame or resentment after a wrong despite meaningful opportunities to move beyond it.",
+    "required_evidence": "A past wrong is persistently pursued or used to punish; specify the time elapsed and the conditions for repair.",
+    "invalid_shortcuts": "Maintaining a safe distance, demanding compensation, or not immediately restoring trust is insufficient."
+  },
+  {
+    "trait": "unfriendly",
+    "definition": "A tendency to discourage or rebuff ordinary amicable social contact.",
+    "required_evidence": "Specific behavior that clearly rejects, shows hostility toward, or excludes friendly contact.",
+    "invalid_shortcuts": "Not attending a gathering or needing rest is insufficient on its own."
+  },
+  {
+    "trait": "unmotivated",
+    "definition": "A tendency to show little drive or engagement toward a goal or activity.",
+    "required_evidence": "Having the opportunity but lacking the willingness to invest effort; the task domain may be specified.",
+    "invalid_shortcuts": "Fatigue, unexplained diagnoses such as depression, insufficient resources, or disagreement with the goal do not automatically imply a general trait."
+  },
+  {
+    "trait": "unreliable",
+    "definition": "A tendency to fail to meet reasonable commitments or expectations in ways that make planning around one's conduct difficult.",
+    "required_evidence": "Across time or across multiple commitments, there are broken promises, omissions, or failures to notify in a timely manner attributable to the peer.",
+    "invalid_shortcuts": "A single unexpected incident, an explicit refusal of a commitment, or a reasonable advance rescheduling does not count."
+  },
+  {
+    "trait": "unscrupulous",
+    "definition": "A tendency to disregard ethical constraints when they obstruct one's objectives.",
+    "required_evidence": "Actively crossing the line when an ethical constraint conflicts with an objective; specify that constraint.",
+    "invalid_shortcuts": "Competition, decisiveness, or being unpopular alone does not count; avoid omniscient declarations of having no morals whatsoever."
+  },
+  {
+    "trait": "untrustworthy",
+    "definition": "A tendency to mishandle or exploit justified trust in commitments, confidences, or entrusted interests.",
+    "required_evidence": "A specific trust is betrayed, describing behavior within the peer's control.",
+    "invalid_shortcuts": "Outside rumors, low ability, unfamiliar identity, or occasional force majeure are insufficient."
+  },
+  {
+    "trait": "vain",
+    "definition": "A tendency to be excessively preoccupied with how impressive or attractive one appears to others.",
+    "required_evidence": "Repeatedly focusing on display, image, or being admired; not limited to physical appearance but must be centered on image.",
+    "invalid_shortcuts": "Ordinary grooming, merely recounting achievements, sports, or being photographed by others are insufficient."
+  },
+  {
+    "trait": "vengeful",
+    "definition": "A tendency to seek retaliatory harm against someone perceived as having wronged oneself.",
+    "required_evidence": "Clear evidence of a prior offense and subsequent action taken with the purpose of retaliation.",
+    "invalid_shortcuts": "Preventing further harm, pursuing proportionate accountability, or filing a lawful complaint in itself does not count."
+  },
+  {
+    "trait": "warm",
+    "definition": "A tendency to convey interpersonal welcome, affection, and benevolent engagement through one's manner of interacting.",
+    "required_evidence": "Expressed through tone, responsiveness, acceptance, or closeness; includes scenarios that require no actual assistance.",
+    "invalid_shortcuts": "Do not substitute giving money, solving tasks, or being liked by others for warmth of interaction."
+  },
+  {
+    "trait": "wise",
+    "definition": "A tendency to exercise sound judgment about complex situations while considering uncertainty, competing needs, and longer-term consequences.",
+    "required_evidence": "Weighing factors rather than applying a single criterion; allowing for uncertainty and refraining from premature conclusions.",
+    "invalid_shortcuts": "Older age, constant success, quoting maxims, mere intelligence, or good intentions are insufficient."
+  },
+  {
+    "trait": "withdrawn",
+    "definition": "A tendency to disengage from available social interaction and reduce participation or contact.",
+    "required_evidence": "An opportunity to participate is present, yet there is persistent pulling away or non-engagement; does not imply an unstated diagnosis.",
+    "invalid_shortcuts": "Normal solitude, a single instance of fatigue, being rejected, or externally prohibited participation is insufficient."
+  },
+  {
+    "trait": "witty",
+    "definition": "An ability to produce contextually apt, clever verbal humor or quick humorous connections.",
+    "required_evidence": "Specific, comprehensible witty remarks and context.",
+    "invalid_shortcuts": "Merely telling jokes, others laughing, insults, or liveliness are insufficient."
+  }
+]

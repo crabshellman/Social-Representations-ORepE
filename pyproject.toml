@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orepe"
+version = "0.1.0"
+description = "Object-side Representation Engineering (ORepE): reading and steering social representations in Large Language Models."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Jiaxing Wu" },
+  { name = "Wenqi Zhang" },
+  { name = "Yucheng Wang" },
+  { name = "Rui Lin" },
+  { name = "Guancheng Zhou" },
+  { name = "Junping Zhang" },
+  { name = "Min Zhang" },
+  { name = "Xipeng Qiu" },
+]
+dependencies = [
+  "numpy>=1.24",
+  "matplotlib>=3.8",
+]
+
+[project.urls]
+Repository = "https://github.com/crabshellman/Social-Representations-ORepE"
+Paper = "https://arxiv.org/abs/2612.27167"
+
+[project.optional-dependencies]
+gpu = [
+  "torch>=2.4",
+  "transformers>=5.0",
+  "accelerate>=1.0",
+  "mistral-common>=1.5",
+  "huggingface-hub>=0.24",
+]
+gpu-tested = [
+  "torch==2.6.0",
+  "transformers==5.15.0",
+  "accelerate==1.14.0",
+  "mistral-common==1.12.0",
+  "huggingface-hub>=0.24",
+]
+notebooks = [
+  "jupyter>=1.0",
+  "ipykernel>=6.29",
+]
+dev = [
+  "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+orepe = ["configs/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]

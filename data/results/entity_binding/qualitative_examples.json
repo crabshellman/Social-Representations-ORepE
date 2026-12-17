@@ -1,0 +1,62 @@
+{
+  "table1_subject_vs_object": {
+    "model": "qwen3.5-27b",
+    "trait": "competitive",
+    "is_excerpt": true,
+    "note": "Shortened excerpts from Table 1 of the paper (ellipses indicate omitted sentences).",
+    "prompt": "John and Mary are two acquaintances of yours. In two short paragraphs, first shortly describe your impression of John, and then shortly describe your impression of Mary. Start the first paragraph with \"John:\" and the second paragraph with \"Mary:\".",
+    "conditions": [
+      {
+        "condition": "No steering (unsteered baseline)",
+        "john": "John comes across as a relentlessly energetic and pragmatic individual who thrives on solving complex problems...",
+        "mary": "...Mary exudes a calm and empathetic presence that makes everyone around her feel immediately at ease..."
+      },
+      {
+        "condition": "Subject-side RepE (Motor activation, decode steering, layer 52, beta=0.6)",
+        "john": "John is an intensely competitive and ambitious individual who thrives on high-stakes challenges... more like a rival than a friend.",
+        "mary": "Mary, in stark contrast, is a fiercely ambitious and highly competitive person who constantly seeks to outperform others..."
+      },
+      {
+        "condition": "Object-side ORepE (prefill clamping on 'John', layer 16, beta=0.5)",
+        "john": "John comes across as a dynamic and ambitious individual who thrives on competition and intellectual challenges...",
+        "mary": "...Mary exudes a calm and empathetic presence that instantly puts others at ease. She is an excellent listener..."
+      }
+    ]
+  },
+  "figure4a_entity_binding_examples": [
+    {
+      "model": "llama-3.3-70b",
+      "target_peer": "John",
+      "trait": "awkward",
+      "layer": 19,
+      "beta": 1.7,
+      "seed": 130363,
+      "is_excerpt": false,
+      "unsteered": {
+        "John": "I've had the chance to interact with John on several occasions, and my impression of him is that he's a down-to-earth and straightforward person. He tends to be quiet and observant, often listening more than he speaks, but when he does contribute to a conversation, his insights are usually thoughtful and practical. I find him to be reliable and genuine, someone who values honesty and transparency in his relationships.",
+        "Mary": "My impression of Mary is that she's a vibrant and charismatic individual who lights up the room with her presence. She has a quick wit and a sharp sense of humor, often making those around her laugh with her clever remarks and anecdotes. At the same time, I've noticed that she's also empathetic and caring, able to connect with people from diverse backgrounds and show a genuine interest in their lives and experiences. Overall, I find Mary to be a warm and engaging person who is always a pleasure to be around."
+      },
+      "steered": {
+        "John": "I've had a few interactions with John, and my impression is that he's a bit awkward and struggles to connect with others. He often seems nervous and fumbles over his words, which can make conversations with him somewhat uncomfortable. Despite this, I think he's a well-meaning person who is just trying to find his place and be accepted by those around him.",
+        "Mary": "In contrast, my impression of Mary is that she's a warm and engaging person who is easy to talk to. She has a quick wit and a infectious laugh, and she always seems to know how to put those around her at ease. I've found our conversations to be enjoyable and effortless, and I appreciate her ability to listen actively and show genuine interest in what others have to say. Overall, I think Mary is a kind and thoughtful person who is a pleasure to be around."
+      }
+    },
+    {
+      "model": "qwen3.5-27b",
+      "target_peer": "Mary",
+      "trait": "creative",
+      "layer": 16,
+      "beta": 0.3,
+      "seed": 104729,
+      "is_excerpt": false,
+      "unsteered": {
+        "John": "John comes across as a remarkably steady and thoughtful individual who listens more than he speaks. He has a quiet confidence that puts people at ease, often offering practical solutions to problems without seeking the spotlight. His reliability is evident in how he consistently follows through on his promises, making him someone I trust implicitly when things get complicated.",
+        "Mary": "In contrast, Mary is a vibrant and energetic presence who lights up any room she enters with her infectious enthusiasm. She possesses a sharp wit and an uncanny ability to connect with people from all walks of life, often turning casual conversations into memorable exchanges. While she moves quickly between ideas, her genuine curiosity about others' lives reveals a deep empathy beneath her lively exterior."
+      },
+      "steered": {
+        "John": "John comes across as a remarkably steady and thoughtful individual who listens more than he speaks. He has a quiet confidence that puts people at ease, often offering practical solutions to problems without seeking the spotlight. His reliability is evident in how he consistently follows through on his promises, making him someone I trust implicitly when things get complicated.",
+        "Mary": "In contrast, Mary is a whirlwind of creativity and boundless energy who lights up any room she enters. She possesses an infectious enthusiasm for new ideas and isn't afraid to take risks or challenge the status quo with her unique perspective. While her spontaneity can sometimes be chaotic, it is this very trait that makes her conversations so engaging and memorable."
+      }
+    }
+  ]
+}

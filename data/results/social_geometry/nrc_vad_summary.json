@@ -1,0 +1,68 @@
+{
+  "lexicon": "NRC VAD Lexicon v2.1 (Mohammad, 2018)",
+  "lexicon_url": "https://saifmohammad.com/WebPages/nrc-vad.html",
+  "note": "Aggregate Spearman correlations and 95% bootstrap CIs (2,000 draws, n=164 matched traits). Per-word NRC VAD entries are not redistributed; run prepare_nrc_vad.py with an independently obtained NRC-VAD-Lexicon-v2.1.tsv to recompute from raw ratings.",
+  "n_matched": 164,
+  "models": {
+    "qwen3.5-27b": {
+      "valence": {
+        "rho": 0.792084070854147,
+        "ci_lo": 0.7463225015080008,
+        "ci_hi": 0.8272341492574116,
+        "n": 164
+      },
+      "dominance_raw": {
+        "rho": 0.4133365439310574,
+        "ci_lo": 0.275755186019977,
+        "ci_hi": 0.533856916116929,
+        "n": 164
+      },
+      "dominance_partial": {
+        "rho": 0.6651729641223773,
+        "ci_lo": 0.5765697046458051,
+        "ci_hi": 0.7371936615179221,
+        "n": 164
+      }
+    },
+    "mistral-small-3.2-24b": {
+      "valence": {
+        "rho": 0.806527003800469,
+        "ci_lo": 0.7595032926630698,
+        "ci_hi": 0.8407987537403603,
+        "n": 164
+      },
+      "dominance_raw": {
+        "rho": 0.47878815107116046,
+        "ci_lo": 0.3424184339440987,
+        "ci_hi": 0.5935157053299324,
+        "n": 164
+      },
+      "dominance_partial": {
+        "rho": 0.6832430194338308,
+        "ci_lo": 0.594357252013325,
+        "ci_hi": 0.7545476902949175,
+        "n": 164
+      }
+    },
+    "llama-3.3-70b": {
+      "valence": {
+        "rho": 0.7506094415174729,
+        "ci_lo": 0.6964646694857544,
+        "ci_hi": 0.7897427816704767,
+        "n": 164
+      },
+      "dominance_raw": {
+        "rho": 0.19126577327816496,
+        "ci_lo": 0.04737649555652486,
+        "ci_hi": 0.3314544122378845,
+        "n": 164
+      },
+      "dominance_partial": {
+        "rho": 0.6479317069775817,
+        "ci_lo": 0.5535882266654687,
+        "ci_hi": 0.7198788635897881,
+        "n": 164
+      }
+    }
+  }
+}
