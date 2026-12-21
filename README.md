@@ -177,23 +177,9 @@ Social-Representations-ORepE/
 
 ---
 
-## Licensing & Third-Party Data
+## License
 
-Original source code is released under the [MIT License](LICENSE). Bundled third-party evaluation benchmarks retain their upstream licenses (full notices and verbatim upstream licenses in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and [`third_party_licenses/`](third_party_licenses/)):
-
-| Asset | Source | License |
-| :--- | :--- | :--- |
-| Code (`src/`, `scripts/`, `experiments/`, `notebooks/`, `tests/`) | This work | [MIT License](LICENSE) |
-| Character ratings (`data/benchmarks/character_alignment/cohorts.json`, `alignment_results.npz`) | [Open-Source Psychometrics Project](https://openpsychometrics.org/tests/characters/data/) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| Code-auditing patches (`data/benchmarks/code_auditing/patches_120.jsonl`) | [SWE-bench Lite](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite) (10 upstream Python repos) | MIT + upstream BSD/MIT/Apache-2.0/Matplotlib |
-| Debate panel (`data/benchmarks/opinion_dynamics/mmlu_pro_panel_100.jsonl`) | [TIGER-Lab MMLU-Pro](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | MIT / Apache-2.0 |
-| NRC VAD summary (`data/results/social_geometry/nrc_vad_summary.json`) | [NRC VAD Lexicon v2.1](https://saifmohammad.com/WebPages/nrc-vad.html) | Aggregate stats only (lexicon not redistributed) |
-
-To populate the optional word-level human scatter in Figure 3b locally, download `NRC-VAD-Lexicon-v2.1.tsv` from <https://saifmohammad.com/WebPages/nrc-vad.html> and run:
-
-```bash
-python -m experiments.social_geometry.prepare_nrc_vad --nrc-tsv /path/to/NRC-VAD-Lexicon-v2.1.tsv
-```
+Source code is released under the [MIT License](LICENSE). Third-party evaluation benchmarks retain their respective upstream licenses (notably, the Open-Source Psychometrics character ratings are under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)); see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for details.
 
 ---
 
