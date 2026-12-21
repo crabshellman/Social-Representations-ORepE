@@ -37,7 +37,7 @@ DEFAULT_HF_REPO_ID = os.environ.get(
 # Pinned 40-char HuggingFace dataset commit SHA (verified against release_assets/checksums.sha256).
 DEFAULT_HF_REVISION = os.environ.get(
     "OREPE_HF_REVISION",
-    "990f21dd60f0b40755d6bda0f3229226973e470a",
+    "e99e7a05ea3451fcd09cef54c2155451a024b819",
 )
 TRUSTED_MANIFEST_PATH = REPO_ROOT / "release_assets" / "checksums.sha256"
 

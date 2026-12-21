@@ -11,6 +11,20 @@ tags:
   - social-representations
   - multi-agent-safety
   - llm-steering
+configs:
+  - config_name: stories
+    default: true
+    data_files:
+      - split: train
+        path: "datasets/social_trait_stories/traits/*.jsonl"
+  - config_name: traits
+    data_files:
+      - split: train
+        path: "datasets/social_trait_stories/traits.json"
+  - config_name: topics
+    data_files:
+      - split: train
+        path: "datasets/social_trait_stories/topics.json"
 ---
 
 # Social Representations & ORepE — Direction Banks & Story Corpus
@@ -36,6 +50,16 @@ python scripts/download_assets.py --subset all
 # Or download only the direction banks, or a single model
 python scripts/download_assets.py --subset directions
 python scripts/download_assets.py --subset qwen3.5-27b
+```
+
+You can also load the story corpus, trait definitions, or topic taxonomy directly with HuggingFace `datasets`:
+
+```python
+from datasets import load_dataset
+
+stories = load_dataset("crabshellman/Social-Representations-ORepE", "stories", split="train")
+traits  = load_dataset("crabshellman/Social-Representations-ORepE", "traits", split="train")
+topics  = load_dataset("crabshellman/Social-Representations-ORepE", "topics", split="train")
 ```
 
 ---
