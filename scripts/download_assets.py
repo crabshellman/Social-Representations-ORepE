@@ -32,11 +32,13 @@ from orepe.extract import load_retained_story_ids
 
 DEFAULT_HF_REPO_ID = os.environ.get(
     "OREPE_HF_REPO",
-    "OpenMOSS-Team/Social-Representations-ORepE",
+    "crabshellman/Social-Representations-ORepE",
 )
-# Default HuggingFace release tag; for strict immutability, pin a 40-char commit SHA via
-# OREPE_HF_REVISION or --revision <commit-sha> (downloads are always verified against checksums.sha256).
-DEFAULT_HF_REVISION = os.environ.get("OREPE_HF_REVISION", "v1.0.0")
+# Pinned 40-char HuggingFace dataset commit SHA (verified against release_assets/checksums.sha256).
+DEFAULT_HF_REVISION = os.environ.get(
+    "OREPE_HF_REVISION",
+    "990f21dd60f0b40755d6bda0f3229226973e470a",
+)
 TRUSTED_MANIFEST_PATH = REPO_ROOT / "release_assets" / "checksums.sha256"
 
 ALLOW_PATTERNS = {

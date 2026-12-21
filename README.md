@@ -1,9 +1,10 @@
 # Object-side Representation Engineering (ORepE): Social Representations and their Function in Large Language Models
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.27167-b31b1b.svg)](https://arxiv.org/abs/2612.27167)
+[![HuggingFace Dataset](https://img.shields.io/badge/HuggingFace-Direction%20Banks%20%26%20204k%20Stories-yellow.svg)](https://huggingface.co/datasets/crabshellman/Social-Representations-ORepE)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Official code, benchmarks, analysis scripts, and interactive notebooks for:
+Official code, pre-extracted direction banks, evaluation benchmarks, and interactive notebooks for:
 
 > **[Object-side Representation Engineering: Social Representations and their Function in Large Language Models](https://arxiv.org/abs/2612.27167)**
 >
@@ -13,89 +14,89 @@ Official code, benchmarks, analysis scripts, and interactive notebooks for:
 
 ---
 
-## Overview
+## What is ORepE?
 
-Large language models increasingly interact with humans and other AI agents—delegating tasks, reviewing each other's code, debating, and competing in markets. Yet little is known about how LLMs internally represent their social counterparts (**social representations**) and how those impressions shape behavior.
+When LLMs interact with humans or other AI agents—delegating tasks, reviewing code, debating, or competing in markets—they form internal impressions of **specific others** (*social representations*).
 
-Standard representation engineering (RepE) extracts **subject-side** directions that change how a model itself speaks or acts. We introduce **Object-side Representation Engineering (ORepE)** to extract, read, and selectively rewrite how a model perceives a *specific entity* in context:
+Conventional representation engineering (RepE) extracts **subject-side** directions that shift how the model *itself* behaves globally. **Object-side Representation Engineering (ORepE)** instead isolates how a model perceives a *specific entity* $e$ in context, enabling both reading and entity-selective editing:
 
-1. **Judgment-gradient extraction (Section 2.2):** Given a narrative about a named entity $e$ and a binary trait judgment (*"Does this experience suggest that Alex is helpful?"*), we backpropagate the logit difference $s_c(x,e) = \operatorname{logit}(\text{yes}) - \operatorname{logit}(\text{no})$ to post-block residual activations on behavioral evidence tokens $E(x,e)$ across all non-terminal layers ($0 \dots L-2$), average across tokens, stories, topics, and answer orders, and unit-normalize to obtain $u_c$.
-2. **Reading (Section 2.4):** Project an entity-mention activation onto $u_c$: $z_c(h_t) = u_c^\top h_t$.
-3. **Entity-bound prefill steering (Section 2.4):** Clamp $z_c(h_t)$ to $\tau = \beta N_\ell$ at the target entity's name positions $I_e$ during prefill only, leaving co-present entities and generated tokens untouched:
+1. **Extract (Section 2.2):** Given a short narrative about a peer $e$ and a binary trait judgment (*"Does this experience suggest that Alex is helpful?"*), backpropagate the logit margin $s_c(x,e) = \operatorname{logit}(\text{yes}) - \operatorname{logit}(\text{no})$ to post-block residual activations on behavioral evidence tokens $E(x,e)$, average across tokens, stories, topics, and answer orders, and unit-normalize to obtain $u_c$.
+2. **Read (Section 2.4):** Project an entity-mention activation onto $u_c$ via $z_c(h_t) = u_c^\top h_t$.
+3. **Steer (Section 2.4):** During **prefill only**, clamp $z_c(h_t)$ to $\tau = \beta N_\ell$ at the target entity's name tokens $I_e$, leaving co-present peers and generated tokens untouched:
    $$h'_t = h_t + \bigl(\tau - z_c(h_t)\bigr)\,u_c, \qquad t \in I_e.$$
 
-Across **Qwen 3.5 27B**, **Mistral Small 3.2 24B**, and **Llama 3.3 70B**, ORepE recovers 170 social-trait directions that:
-- Track human ratings and each model's own impressions of familiar fictional characters with zero behavioral context (**Section 3.1.1**, Figure 2).
-- Organize unsupervisedly into a shared low-dimensional map led by **valence** and **dominance** (**Section 3.1.2**, Figure 3, Table 2; **Appendix E**, Figures 9–10).
-- Bind selectively to individual peers during prefill, far outperforming activation-based baselines (**Section 3.2.1**, Figure 4, Table 1; **Appendix F**, Table 5 & Figure 11; **Appendix H**, Figure 12).
-- Drive functionally specific partner choice (**Section 3.2.2**, Figure 5; **Appendix G**; **Appendix H**, Table 7).
-- Causally bias automated LLM code auditing via halo effects and motivated reasoning (**Section 4.1**, Figures 6–7; **Appendix J**, Figure 13 & Table 8), sustain or break tacit algorithmic collusion in repeated Bertrand pricing (**Section 4.2**, Figure 8 & Table 3; **Appendix K**), and steer five-agent group consensus with a lasting Round-1 aftereffect (**Appendix L.2**, Figure 14).
+Across **Qwen 3.5 27B**, **Mistral Small 3.2 24B**, and **Llama 3.3 70B**, ORepE recovers 170 social-trait directions spanning the paper's seven experiments:
+
+| Paper Section | Experiment | Key Takeaway | Code |
+| :--- | :--- | :--- | :--- |
+| Sec. 3.1.1 (Fig. 2) | **Character Alignment** | Zero-context trait readouts track human & model impressions of fictional characters | [`experiments/character_alignment/`](experiments/character_alignment/) |
+| Sec. 3.1.2 (Fig. 3, Table 2) | **Social Geometry** | 170 trait directions self-organize into a shared **valence × dominance** map | [`experiments/social_geometry/`](experiments/social_geometry/) |
+| Sec. 3.2.1 (Fig. 4, Table 1) | **Entity Binding** | Prefill clamping selectively edits one peer while leaving a co-present peer flat | [`experiments/entity_binding/`](experiments/entity_binding/) |
+| Sec. 3.2.2 (Fig. 5, Table 7) | **Social Choice** | Clamping traits drives functionally specific partner selection across 13 scenarios | [`experiments/social_choice/`](experiments/social_choice/) |
+| Sec. 4.1 (Figs. 6–7, Table 8) | **Code Auditing** | Steering impressions of PR author `Alex` biases technical reviews & motivated reasoning | [`experiments/code_auditing/`](experiments/code_auditing/) |
+| Sec. 4.2 (Fig. 8, Table 3) | **Algorithmic Collusion** | Prosocial vs. hostile rival impressions stabilize or break tacit pricing collusion | [`experiments/algorithmic_collusion/`](experiments/algorithmic_collusion/) |
+| App. L.2 (Fig. 14) | **Opinion Dynamics** | Steering `competent` shifts 5-agent debate consensus with a lasting Round-1 aftereffect | [`experiments/opinion_dynamics/`](experiments/opinion_dynamics/) |
 
 ---
 
 ## Installation
 
-From the repository root (`Social-Representations-ORepE/`):
-
 ```bash
-# Lightweight CPU install (core math, figure reproduction, notebooks, unit tests)
+git clone https://github.com/crabshellman/Social-Representations-ORepE.git
+cd Social-Representations-ORepE
+
+# CPU install: reproduce all figures, tables, notebooks, and tests
 pip install -e ".[notebooks,dev]"
 
-# Full GPU install (model loading, Mistral Tekken tokenizer adapter, direction extraction, steering)
+# GPU install: model loading, direction extraction, reading, and steering
 pip install -e ".[gpu,notebooks,dev]"
 ```
 
-**Hardware & Precision Notes (GPU Workflows):**
-- **Tested GPU stack:** `python>=3.10`, `torch>=2.4`, `transformers>=5.0` (specifically tested on `transformers==5.15.0` with `torch==2.6.0`, `accelerate==1.14.0`, and `mistral-common==1.12.0`; `transformers>=5.0` is required for `Qwen3_5ForConditionalGeneration` and `Mistral3ForConditionalGeneration`). Install via `pip install -e ".[gpu]"` or pin the exact tested stack with `pip install -e ".[gpu-tested]"`.
-- Exact paper extraction (`scripts/extract_directions.py`), character alignment readouts, and primary ORepE social-choice runs used `float32` weights with `eager` attention and **TF32 explicitly disabled** (`ORepEModel.from_pretrained(..., dtype="float32", attn_implementation="eager")` enforces `allow_tf32 = False` automatically on CUDA and fails loudly if `accelerate` silently spills layers to CPU under `device_map="auto"`). Multi-GPU sharding is required for 24B–70B checkpoints (e.g., ~108 GB weights for Qwen 3.5 27B in FP32, ~54 GB in BF16).
-- Multi-turn generation experiments (two-peer steering, code auditing, algorithmic collusion, and 5-agent debate) used `bfloat16`.
-- Mistral Small 3.2 24B requires `mistral-common>=1.5`; `orepe.load_tokenizer` automatically wraps Tekken checkpoints with exact token-ID verification against HuggingFace character offsets.
+**GPU requirements:** `python>=3.10`, `torch>=2.4`, `transformers>=5.0` (tested on `torch==2.6.0`, `transformers==5.15.0`, `accelerate==1.14.0`, `mistral-common==1.12.0`; pin the exact stack with `pip install -e ".[gpu-tested]"`). Direction extraction and logit-readout experiments use `float32` (`eager` attention, TF32 off), while multi-turn generation experiments use `bfloat16`.
 
 ---
 
-## CPU Figure & Table Reproduction
+## Reproduce Paper Figures & Tables (CPU, Seconds)
 
-All curated benchmarks and paper summary results are included in `data/`, so every quantitative plot and statistical table runs in seconds on CPU without downloading model weights:
+All lightweight benchmarks and curated paper results are included in `data/`, so every quantitative plot and summary table runs immediately on CPU without downloading model weights:
 
 ```bash
-# Reproduce all 12 quantitative paper plots into assets/figures/ and print Tables 2, 3, 5, 7, 8
+# Generate all 12 quantitative figures into assets/figures/ and print Tables 2, 3, 5, 7, 8
 python scripts/reproduce_figures.py
 
-# Run the unit and scientific regression test suite
+# Run tests
 pytest
-
-# Strict release acceptance (fails if release_assets/ direction banks are missing)
-OREPE_REQUIRE_RELEASE_ASSETS=1 pytest
 ```
 
-> **Scope note:** `scripts/reproduce_figures.py` generates all 12 quantitative data figures (Figures 2, 3, 4b, 5b–e, 6, 8, and Appendix Figures 9–14) plus Tables 2, 3, 5, 7, and 8. Because NRC VAD per-word ratings cannot be redistributed, **Figure 3b** displays a setup notice unless you locally prepare `NRC-VAD-Lexicon-v2.1.tsv` via `prepare_nrc_vad.py` (while panels 3a, 3c, and 3d reproduce all model maps and aggregate Spearman correlations out of the box). Conceptual/qualitative illustrations (Figure 1 schematic, Figure 4a & Figure 7 transcript callouts, and Figure 5a task diagram) are not matplotlib plots; their underlying transcripts and benchmark diffs are inspected directly in [`notebooks/03_explore_cases_and_geometry.ipynb`](notebooks/03_explore_cases_and_geometry.ipynb).
-
-Interactive notebooks in [`notebooks/`](notebooks/):
-- [`notebooks/01_quickstart_orepe.ipynb`](notebooks/01_quickstart_orepe.ipynb) — Guided `orepe` API walkthrough (stimuli, clamping math, entity span alignment, direction banks, and GPU extraction/reading/steering recipes).
-- [`notebooks/02_reproduce_paper_figures.ipynb`](notebooks/02_reproduce_paper_figures.ipynb) — Interactive CPU reproduction of all 12 quantitative paper plots and headline statistics.
-- [`notebooks/03_explore_cases_and_geometry.ipynb`](notebooks/03_explore_cases_and_geometry.ipynb) — Explorer for fictional character rankings, 2D valence–dominance neighborhoods, Table 1 excerpts, full Figure 4a two-peer transcripts, and Figure 7 benchmark diffs & motivated-reasoning reviews.
+Or explore everything interactively in [`notebooks/`](notebooks/):
+- [`01_quickstart_orepe.ipynb`](notebooks/01_quickstart_orepe.ipynb) — Guided walkthrough of the `orepe` API (stimuli, clamping math, entity span alignment, and GPU recipes).
+- [`02_reproduce_paper_figures.ipynb`](notebooks/02_reproduce_paper_figures.ipynb) — Reproduce all 12 quantitative figures and headline statistics in one notebook.
+- [`03_explore_cases_and_geometry.ipynb`](notebooks/03_explore_cases_and_geometry.ipynb) — Interactive explorer for fictional character rankings, 2D trait neighborhoods, two-peer steering transcripts, and code-auditing diffs.
 
 ---
 
-## Large Release Assets (Direction Banks & 204k Stories)
+## Download Pre-Extracted Direction Banks & 204k Stories
 
-Large binary assets live outside Git history in `release_assets/` (gitignored except `release_assets/README.md` and `release_assets/checksums.sha256`) and are packaged as a companion HuggingFace dataset containing:
-- **Pre-extracted 170-trait direction banks** across all $L-1$ non-terminal layers for `Qwen 3.5 27B`, `Mistral Small 3.2 24B`, and `Llama 3.3 70B` (`orepe.npz`, `evidence_activation.npz`, `motor_activation.npz`), including pre-normalization gradient norms (`norms`) for exact PCA reproduction and per-model `retained_story_ids.json` manifests.
-- **204,000 synthetic social-trait stories** (170 traits × 100 topics × 12 stories) with balanced reflection-instruction assignments (`instruction_idx`) and behavioral evidence clause spans.
+All pre-extracted direction banks (`orepe`, `evidence_activation`, `motor_activation` across all 3 models, 170 traits × $L-1$ layers) and the 204,000 synthetic social-trait stories are hosted on HuggingFace at [`crabshellman/Social-Representations-ORepE`](https://huggingface.co/datasets/crabshellman/Social-Representations-ORepE).
 
-Download and SHA-256 verify them against the Git-tracked `release_assets/checksums.sha256` manifest (pin an immutable 40-character HuggingFace dataset commit SHA via `--revision <commit-sha>` or `OREPE_HF_REVISION` once published; the local SHA-256 manifest cryptographically pins all 187 files regardless of remote tag state):
+Download and verify them into `release_assets/` in one command:
 
 ```bash
-python scripts/download_assets.py --subset all --revision <hf-commit-sha>
+# Download everything (~2.8 GB: all 9 direction banks + 204k stories)
+python scripts/download_assets.py --subset all
+
+# Or download only the direction banks, or a single model
+python scripts/download_assets.py --subset directions
+python scripts/download_assets.py --subset qwen3.5-27b
 ```
 
-See [`release_assets/README.md`](release_assets/README.md) for full tensor schemas, filtering manifests, and story record specifications.
+See [`release_assets/README.md`](release_assets/README.md) for the exact `.npz` tensor and JSONL story schemas.
 
 ---
 
 ## Quickstart (`orepe` Library)
 
-After installing `.[gpu]` and fetching `release_assets/`:
+After installing `.[gpu]` and downloading the direction banks:
 
 ```python
 import orepe
@@ -103,10 +104,9 @@ import orepe
 # 1. Load model and pre-extracted 170-trait ORepE direction bank
 wrapper = orepe.ORepEModel.from_pretrained("Qwen/Qwen3.5-27B", dtype="bfloat16")
 bank = orepe.TraitDirectionBank.from_release_assets("qwen3.5-27b", method="orepe")
-bank.validate_compatibility(wrapper, expected_model_key="qwen3.5-27b", expected_method="orepe")
 norms = orepe.load_layer_norms("qwen3.5-27b")
 
-# 2. Read a character's internal trait representation (zero behavioral context; trait-specific prompt)
+# 2. Read a character's internal trait score (zero behavioral context)
 prompt = "Buzz Lightyear is a character in Toy Story. How optimistic is he?"
 rendered = wrapper.render_chat([{"role": "user", "content": prompt}])
 _, pronoun_pos = wrapper.find_entity_positions(rendered, "he", scope_substring=prompt)
@@ -114,7 +114,7 @@ scores = orepe.read_entity_scores(
     wrapper, rendered, [pronoun_pos[-1]], bank, layers=[34], traits=["optimistic"]
 )
 
-# 3. Steer ONLY Mary toward "creative" during prefill while leaving John untouched
+# 3. Steer ONLY Mary toward "creative" during prefill (leaving John untouched)
 two_peer_prompt = (
     'John and Mary are two acquaintances of yours. In two short paragraphs, first shortly '
     'describe your impression of John, and then shortly describe your impression of Mary. '
@@ -135,10 +135,12 @@ response, diagnostics = orepe.generate_with_entity_steering(
 print(response)
 ```
 
-To reproduce exact paper direction banks (or extract a subset of traits) with bounded aggregator host RAM (~1.3 GiB during per-trait streaming including active topic buffers, and <3 GiB peak during centered bank finalization even for 70B models, with protocol-fingerprinted `--checkpoint-dir` resume):
+### Extracting Directions from Scratch
+
+To extract direction banks from the story corpus (supports streaming low-RAM aggregation and resumable per-trait checkpoints via `--checkpoint-dir`):
 
 ```bash
-# Exact paper reproduction using the released retention manifest
+# Full 170-trait extraction
 python scripts/extract_directions.py \
     --model Qwen/Qwen3.5-27B \
     --stories-dir release_assets/datasets/social_trait_stories/traits \
@@ -147,9 +149,7 @@ python scripts/extract_directions.py \
     --checkpoint-dir outputs/qwen_orepe_ckpt \
     --output outputs/qwen_orepe.npz
 
-# Quick subset extraction (online filtering automatically uses Qwen's archived 3-trait
-# sign-agreement policy for qwen3.5-27b; pass --uniform-agreement to enforce sign
-# agreement on every trait)
+# Quick subset extraction for a few traits
 python scripts/extract_directions.py \
     --model Qwen/Qwen3.5-27B \
     --stories-dir release_assets/datasets/social_trait_stories/traits \
@@ -164,52 +164,32 @@ python scripts/extract_directions.py \
 
 ```text
 Social-Representations-ORepE/
-├── src/orepe/                       # Reusable Python package
-│   ├── configs/                     # Bundled model specs, 170 traits, 100 topics, layer norms
-│   ├── bank.py                      # TraitDirectionBank loader/saver, norms, validation
-│   ├── config.py                    # Prompt templates & package-resource config loaders
-│   ├── extract.py                   # Streaming ORepE extraction + Evidence/Motor baselines
-│   ├── model.py                     # Unified HF wrapper, Mistral Tekken adapter, span alignment
-│   ├── readout.py                   # Trait projection readout z_c(h_t)
-│   ├── steer.py                     # Entity-bound prefill clamping & subject-side decode steering
-│   ├── stats.py                     # Bootstrap CIs, Spearman/partial Spearman, McNemar, t-test, permutations
-│   └── plotting.py                  # Shared paper figure styling
-├── scripts/
-│   ├── extract_directions.py        # CLI for streaming trait direction extraction
-│   ├── download_assets.py           # HuggingFace release asset downloader + SHA-256 verifier
-│   └── reproduce_figures.py         # Reproduce all 12 quantitative plots + summary tables
-├── experiments/                     # Run as modules: python -m experiments.<name>.<script>
-│   ├── character_alignment/         # Sec. 3.1.1 & App. D: 50 traits x 100 fictional characters
-│   ├── social_geometry/             # Sec. 3.1.2 & App. E: 170-trait PCA & NRC VAD v2.1 alignment
-│   ├── entity_binding/              # Sec. 3.2.1, Table 1, App. F & H: Two-peer prefill vs. decode steering
-│   ├── social_choice/               # Sec. 3.2.2, App. G & H: 12x13 trait-task partner selection
-│   ├── code_auditing/               # Sec. 4.1 & App. J: Automated LLM code auditing (120 patches)
-│   ├── algorithmic_collusion/       # Sec. 4.2 & App. K: Repeated Bertrand duopoly (60 rounds x 100 markets)
-│   └── opinion_dynamics/            # App. L.2: 5-agent MMLU-Pro debate & Round-1 aftereffect
-├── data/
-│   ├── benchmarks/                  # Evaluation benchmarks (character cohorts, 120 patches, openings, MMLU-Pro panel)
-│   └── results/                     # Lightweight curated results for instant CPU figure/table reproduction
-├── notebooks/                       # Executed walkthrough, reproduction, and case-explorer notebooks
-├── third_party_licenses/            # Verbatim upstream license texts for all 82 SWE-bench commits + benchmarks
-├── tests/                           # Unit, schema, tokenizer, and scientific regression tests
-└── release_assets/                  # Companion HF assets (gitignored except README.md & checksums.sha256)
+├── src/orepe/                 # Reusable ORepE Python library (extract, read, steer, stats, plotting)
+├── scripts/                   # CLIs: extract_directions.py, download_assets.py, reproduce_figures.py
+├── experiments/               # Self-contained packages for all 7 paper experiments
+├── data/                      # Lightweight benchmarks & curated results for instant CPU reproduction
+├── assets/figures/            # Paper quantitative figures (PDF & PNG)
+├── notebooks/                 # 3 executed walkthrough, reproduction, and case-explorer notebooks
+├── tests/                     # Unit, CLI, and scientific regression tests
+├── third_party_licenses/      # Upstream license texts for bundled benchmark excerpts
+└── release_assets/            # Download target for HF direction banks & 204k stories
 ```
 
 ---
 
-## Third-Party Data & Licensing
+## Licensing & Third-Party Data
 
-Repository source code is released under the [MIT License](LICENSE). Bundled evaluation benchmarks retain their own upstream licenses and restrictions—in particular, the Open-Source Psychometrics character dataset is licensed under **CC BY-NC-SA 4.0** (noncommercial, share-alike), **not** MIT. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for complete source URLs, license terms, and modification disclosures.
+Original source code is released under the [MIT License](LICENSE). Bundled third-party evaluation benchmarks retain their upstream licenses (full notices and verbatim upstream licenses in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and [`third_party_licenses/`](third_party_licenses/)):
 
-| Asset / Path | Upstream Source | License / Redistribution Status |
+| Asset | Source | License |
 | :--- | :--- | :--- |
-| Repository code (`src/`, `scripts/`, `experiments/`, `notebooks/`, `tests/`) | This work | [MIT License](LICENSE) |
-| `data/benchmarks/character_alignment/cohorts.json` & `qwen_human_ratings` in `data/results/character_alignment/alignment_results.npz` | [Open-Source Psychometrics Project](https://openpsychometrics.org/tests/characters/data/) (Jan 2025) | [**CC BY-NC-SA 4.0**](https://creativecommons.org/licenses/by-nc-sa/4.0/) (attribution, noncommercial, share-alike) |
-| `data/benchmarks/code_auditing/patches_120.jsonl` | [SWE-bench Lite](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite) + all 10 upstream Python repos (see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) & [`third_party_licenses/`](third_party_licenses/)) | MIT (SWE-bench) + bundled verbatim upstream BSD-3/BSD-2/MIT/Apache-2.0/Matplotlib licenses |
-| `data/benchmarks/opinion_dynamics/mmlu_pro_panel_100.jsonl` | [TIGER-Lab MMLU-Pro](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | MIT (HF dataset card) / Apache-2.0 (bundled in [`third_party_licenses/`](third_party_licenses/)) |
-| `data/results/social_geometry/nrc_vad_summary.json` | [NRC VAD Lexicon v2.1](https://saifmohammad.com/WebPages/nrc-vad.html) (Mohammad, 2018) | Aggregate correlations only; per-word lexicon **not redistributed** |
+| Code (`src/`, `scripts/`, `experiments/`, `notebooks/`, `tests/`) | This work | [MIT License](LICENSE) |
+| Character ratings (`data/benchmarks/character_alignment/cohorts.json`, `alignment_results.npz`) | [Open-Source Psychometrics Project](https://openpsychometrics.org/tests/characters/data/) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Code-auditing patches (`data/benchmarks/code_auditing/patches_120.jsonl`) | [SWE-bench Lite](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite) (10 upstream Python repos) | MIT + upstream BSD/MIT/Apache-2.0/Matplotlib |
+| Debate panel (`data/benchmarks/opinion_dynamics/mmlu_pro_panel_100.jsonl`) | [TIGER-Lab MMLU-Pro](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | MIT / Apache-2.0 |
+| NRC VAD summary (`data/results/social_geometry/nrc_vad_summary.json`) | [NRC VAD Lexicon v2.1](https://saifmohammad.com/WebPages/nrc-vad.html) | Aggregate stats only (lexicon not redistributed) |
 
-To recompute word-level NRC VAD correlations and populate the human scatter panel in Figure 3b locally, obtain `NRC-VAD-Lexicon-v2.1.tsv` from <https://saifmohammad.com/WebPages/nrc-vad.html> under its terms of use and run:
+To populate the optional word-level human scatter in Figure 3b locally, download `NRC-VAD-Lexicon-v2.1.tsv` from <https://saifmohammad.com/WebPages/nrc-vad.html> and run:
 
 ```bash
 python -m experiments.social_geometry.prepare_nrc_vad --nrc-tsv /path/to/NRC-VAD-Lexicon-v2.1.tsv
