@@ -20,7 +20,7 @@ When LLMs interact with humans or other AI agents—delegating tasks, reviewing 
 
 Conventional representation engineering (RepE) extracts **subject-side** directions that shift how the model *itself* behaves globally. **Object-side Representation Engineering (ORepE)** instead isolates how a model perceives a *specific entity* $e$ in context, enabling both reading and entity-selective editing:
 
-1. **Extract (Section 2.2):** Given a short narrative about a peer $e$ and a binary trait judgment (*"Does this experience suggest that Alex is helpful?"*), backpropagate the logit margin $s_c(x,e) = \operatorname{logit}(\text{yes}) - \operatorname{logit}(\text{no})$ to post-block residual activations on behavioral evidence tokens $E(x,e)$, average across tokens, stories, topics, and answer orders, and unit-normalize to obtain $u_c$.
+1. **Extract (Section 2.2):** Given a short narrative about a peer $e$ and a binary trait judgment (*"Does this experience suggest that Alex is helpful?"*), backpropagate the logit margin $s_c(x,e) = \mathrm{logit}(\text{yes}) - \mathrm{logit}(\text{no})$ to post-block residual activations on behavioral evidence tokens $E(x,e)$, average across tokens, stories, topics, and answer orders, and unit-normalize to obtain $u_c$.
 2. **Read (Section 2.4):** Project an entity-mention activation onto $u_c$ via $z_c(h_t) = u_c^\top h_t$.
 3. **Steer (Section 2.4):** During **prefill only**, clamp $z_c(h_t)$ to $\tau = \beta N_\ell$ at the target entity's name tokens $I_e$, leaving co-present peers and generated tokens untouched:
    $$h'_t = h_t + \bigl(\tau - z_c(h_t)\bigr)\,u_c, \qquad t \in I_e.$$
@@ -53,6 +53,8 @@ pip install -e ".[gpu,notebooks,dev]"
 ```
 
 **GPU requirements:** `python>=3.10`, `torch>=2.4`, `transformers>=5.0` (tested on `torch==2.6.0`, `transformers==5.15.0`, `accelerate==1.14.0`, `mistral-common==1.12.0`; pin the exact stack with `pip install -e ".[gpu-tested]"`). Direction extraction and logit-readout experiments use `float32` (`eager` attention, TF32 off), while multi-turn generation experiments use `bfloat16`.
+
+Please [cite us](#citation) if you use our code or data or build on our ideas.
 
 ---
 
@@ -185,7 +187,7 @@ Source code is released under the [MIT License](LICENSE). Third-party evaluation
 
 ## Citation
 
-If you find this work or codebase useful, please cite:
+Please cite our paper if you use our code, dataset, or pre-extracted direction banks, or build on the ideas in this work.
 
 ```bibtex
 @article{wu2026orepe,
