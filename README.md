@@ -198,3 +198,9 @@ Please cite our paper if you use our code, dataset, or pre-extracted direction b
   url     = {https://arxiv.org/abs/2612.27167}
 }
 ```
+
+---
+
+## Other Links
+
+[Blog](https://jiaxingwu.com/social-representations/) · [Video](https://www.youtube.com/watch?v=kK5kBrIvA1E) · [Tweet thread](https://x.com/crabshellman/status/2135441492101787933)
