@@ -1,5 +1,5 @@
 ---
-license: mit
+license: cc-by-4.0
 task_categories:
   - text-classification
   - text-generation
@@ -61,6 +61,8 @@ stories = load_dataset("crabshellman/Social-Representations-ORepE", "stories", s
 traits  = load_dataset("crabshellman/Social-Representations-ORepE", "traits", split="train")
 topics  = load_dataset("crabshellman/Social-Representations-ORepE", "topics", split="train")
 ```
+
+Please [cite us](#citation) if you use this dataset or the pre-extracted direction banks.
 
 ---
 
@@ -136,7 +138,19 @@ python scripts/download_assets.py --verify-only --subset all
 
 ---
 
+## License
+
+The authors license the synthetic stories, evidence annotations, trait definitions, topic taxonomy, and pre-extracted direction banks under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) to the extent they hold the applicable rights.
+
+When sharing the dataset or an adaptation, credit Jiaxing Wu et al., link to the [original dataset](https://huggingface.co/datasets/crabshellman/Social-Representations-ORepE) and the [license](https://creativecommons.org/licenses/by/4.0/), and indicate any changes.
+
+Earlier releases published under MIT retain their original terms. The [source code](https://github.com/crabshellman/Social-Representations-ORepE/blob/main/LICENSE) remains under MIT. The underlying models retain their own licenses. This dataset contains no model weights.
+
+---
+
 ## Citation
+
+If you use any part of this dataset, including the synthetic story corpus, social trait definitions, pre-extracted direction banks, or their derivatives, in your research, please cite our paper:
 
 ```bibtex
 @article{wu2026orepe,
@@ -147,3 +161,9 @@ python scripts/download_assets.py --verify-only --subset all
   url     = {https://arxiv.org/abs/2612.27167}
 }
 ```
+
+---
+
+## Other Links
+
+[Blog](https://jiaxingwu.com/social-representations/) · [Video](https://www.youtube.com/watch?v=kK5kBrIvA1E) · [Tweet thread](https://x.com/crabshellman/status/2135441492101787933)

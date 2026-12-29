@@ -2,7 +2,8 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.27167-b31b1b.svg)](https://arxiv.org/abs/2612.27167)
 [![HuggingFace Dataset](https://img.shields.io/badge/HuggingFace-Direction%20Banks%20%26%20204k%20Stories-yellow.svg)](https://huggingface.co/datasets/crabshellman/Social-Representations-ORepE)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
+[![Dataset: CC BY 4.0](https://img.shields.io/badge/Dataset-CC%20BY%204.0-green.svg)](release_assets/README.md#license)
 
 Official code, pre-extracted direction banks, evaluation benchmarks, and interactive notebooks for:
 
@@ -181,7 +182,9 @@ Social-Representations-ORepE/
 
 ## License
 
-Source code is released under the [MIT License](LICENSE). Third-party evaluation benchmarks retain their respective upstream licenses (notably, the Open-Source Psychometrics character ratings are under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)); see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for details.
+- **Code** is available under the [MIT License](LICENSE).
+- **The [ORepE dataset](https://huggingface.co/datasets/crabshellman/Social-Representations-ORepE)** includes the synthetic stories, evidence annotations, trait definitions, topic taxonomy, and pre-extracted direction banks. The authors release these under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent they hold the applicable rights. See the [dataset card](release_assets/README.md#license) for attribution and earlier releases.
+- **Third-party benchmarks** retain their upstream licenses, including [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) for the Open-Source Psychometrics character ratings. See [third-party notices](THIRD_PARTY_NOTICES.md).
 
 ---
 

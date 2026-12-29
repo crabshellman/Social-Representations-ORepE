@@ -2,6 +2,8 @@
 
 The **source code** in this repository (`src/`, `scripts/`, `experiments/`, `tests/`, and `notebooks/`) is released under the [MIT License](LICENSE).
 
+The [ORepE dataset](release_assets/README.md#license) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the rights held by the authors. This license does not cover third-party evaluation data or model weights.
+
 Evaluation benchmarks and derived result arrays under `data/` that originate from third-party datasets or upstream open-source repositories retain their respective upstream licenses, attribution notices, and usage restrictions. The repository's MIT License applies solely to original software authored for this project and does **not** supersede third-party data or upstream source-code licenses.
 
 ---
